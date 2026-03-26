@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run refreshTypes)",
+      "Bash(npm start)",
+      "Bash(pac auth list)",
+      "Bash(pac pcf push --publisher-prefix smc)",
+      "Bash(npm install)",
+      "Bash(npm run build)"
+    ]
+  }
+}

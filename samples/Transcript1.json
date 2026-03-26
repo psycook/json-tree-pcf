@@ -1,0 +1,1129 @@
+{
+    "activities": [
+        {
+            "valueType": "ConversationInfo",
+            "type": "trace",
+            "timestamp": 1769770271,
+            "from": {
+                "id": "",
+                "role": 0
+            },
+            "value": {
+                "lastSessionOutcome": "Abandoned",
+                "lastSessionOutcomeReason": "UserExit",
+                "isDesignMode": false,
+                "locale": ""
+            }
+        },
+        {
+            "id": "00789c5a-44aa-4408-be1f-e69bd8b74912",
+            "type": "message",
+            "timestamp": 1769770271,
+            "from": {
+                "id": "d6dfe19d-085b-3818-0f2b-c5c78c0a96fc",
+                "aadObjectId": "8bab904a-fa66-441f-83b5-86999050f794",
+                "role": 1
+            },
+            "channelId": "pva-autonomous",
+            "text": "Research the Company Nvidia. Focus on only the following topics:\r\n1. Product launches\r\n2. Team changes\r\n3. Strategic moves\r\n4. New and media coverage (filtered for readability and relevance)\r\n\r\nPlease takes my notes into account when performing this research: Need to understand sustainability\r\n\r\n Give the response in modern valid HTML",
+            "attachments": []
+        },
+        {
+            "id": "9f0072ae-8d5e-4ebc-bc62-314df2e81571",
+            "type": "endOfConversation",
+            "timestamp": 1769770272,
+            "from": {
+                "id": "e15b73e5-2133-9363-1498-f34b4b729f29",
+                "role": 0
+            },
+            "channelId": "pva-autonomous",
+            "attachments": [],
+            "replyToId": "00789c5a-44aa-4408-be1f-e69bd8b74912"
+        },
+        {
+            "valueType": "DynamicPlanReceived",
+            "id": "9fbd1945-75c4-4163-862b-b5ec1cb6a2c5",
+            "type": "event",
+            "timestamp": 1769770281,
+            "from": {
+                "id": "e15b73e5-2133-9363-1498-f34b4b729f29",
+                "role": 0
+            },
+            "name": "DynamicPlanReceived",
+            "channelId": "pva-autonomous",
+            "attachments": [],
+            "replyToId": "00789c5a-44aa-4408-be1f-e69bd8b74912",
+            "value": {
+                "steps": [
+                    "P:UniversalSearchTool"
+                ],
+                "isFinalPlan": false,
+                "planIdentifier": "7dbf966f-db63-4a2f-a702-7e124ece87cd"
+            }
+        },
+        {
+            "id": "5e9d056a-bba8-4596-80a0-06365ac60c98",
+            "type": "event",
+            "timestamp": 1769770281,
+            "from": {
+                "id": "e15b73e5-2133-9363-1498-f34b4b729f29",
+                "role": 0
+            },
+            "name": "DynamicPlanReceivedDebug",
+            "channelId": "pva-autonomous",
+            "attachments": [],
+            "replyToId": "00789c5a-44aa-4408-be1f-e69bd8b74912",
+            "value": {
+                "summary": "",
+                "ask": "Research the Company Nvidia. Focus on only the following topics:\r\n1. Product launches\r\n2. Team changes\r\n3. Strategic moves\r\n4. New and media coverage (filtered for readability and relevance)\r\n\r\nPlease takes my notes into account when performing this research: Need to understand sustainability\r\n\r\n Give the response in modern valid HTML",
+                "planIdentifier": "7dbf966f-db63-4a2f-a702-7e124ece87cd",
+                "isFinalPlan": false
+            }
+        },
+        {
+            "valueType": "DynamicPlanStepTriggered",
+            "id": "8379cd06-0d8f-4b62-a884-d0b228be1c45",
+            "type": "event",
+            "timestamp": 1769770281,
+            "from": {
+                "id": "e15b73e5-2133-9363-1498-f34b4b729f29",
+                "role": 0
+            },
+            "name": "DynamicPlanStepTriggered",
+            "channelId": "pva-autonomous",
+            "attachments": [],
+            "replyToId": "00789c5a-44aa-4408-be1f-e69bd8b74912",
+            "value": {
+                "planIdentifier": "7dbf966f-db63-4a2f-a702-7e124ece87cd",
+                "stepId": "9f361deb-0b75-4448-b09d-2d8beda94350",
+                "taskDialogId": "P:UniversalSearchTool",
+                "thought": "The user wants me to research Nvidia with a focus on:\n1. Product launches\n2. Team changes\n3. Strategic moves\n4. News and media coverage (filtered for readability and relevance)\n\nThey also mentioned a note about needing to understand sustainability.\n\nThey want the response in modern valid HTML format.\n\nI should use the UniversalSearchTool to gather information about Nvidia regarding these specific topics. I\u0027ll need to search for recent information about Nvidia\u0027s products, team changes, strategic moves, and news coverage. I should also look for information about Nvidia\u0027s sustainability initiatives since the user mentioned this in their notes.\n\nLet me start with multiple searches to cover all the required topics comprehensively.I\u0027ll research Nvidia focusing on the specific topics you\u0027ve requested, including sustainability aspects as per your notes. Let me gather the latest information about their product launches, team changes, strategic moves, and relevant media coverage.",
+                "state": 1,
+                "hasRecommendations": false,
+                "type": "KnowledgeSource"
+            }
+        },
+        {
+            "id": "edfcef48-b64c-48c7-9e4e-0e15b370d085",
+            "type": "event",
+            "timestamp": 1769770281,
+            "from": {
+                "id": "e15b73e5-2133-9363-1498-f34b4b729f29",
+                "role": 0
+            },
+            "name": "DynamicPlanStepBindUpdate",
+            "channelId": "pva-autonomous",
+            "attachments": [],
+            "replyToId": "00789c5a-44aa-4408-be1f-e69bd8b74912",
+            "value": {
+                "taskDialogId": "P:UniversalSearchTool",
+                "stepId": "9f361deb-0b75-4448-b09d-2d8beda94350",
+                "arguments": {
+                    "search_keywords": "Nvidia product launches, new GPU, AI chips, data center products, gaming graphics cards, 2024, 2025",
+                    "enable_summarization": false,
+                    "search_query": "What are Nvidia\u0027s latest product launches and new products in 2024 and 2025?"
+                },
+                "planIdentifier": "7dbf966f-db63-4a2f-a702-7e124ece87cd"
+            }
+        },
+        {
+            "id": "7188c746-9a64-4ebf-b0ce-4b53d7385401",
+            "type": "event",
+            "timestamp": 1769770283,
+            "from": {
+                "id": "e15b73e5-2133-9363-1498-f34b4b729f29",
+                "role": 0
+            },
+            "name": "UniversalSearchToolTraceData",
+            "channelId": "pva-autonomous",
+            "attachments": [],
+            "replyToId": "00789c5a-44aa-4408-be1f-e69bd8b74912",
+            "value": {
+                "toolId": "P:UniversalSearchTool",
+                "knowledgeSources": [
+                    "BingUnscopedSearchKnowledge"
+                ],
+                "outputKnowledgeSources": [
+                    "BingUnscopedSearchKnowledge"
+                ],
+                "fullResults": [],
+                "filteredResults": []
+            }
+        },
+        {
+            "id": "6a212db5-13ba-41e0-a8c4-8c56d6fc2a01",
+            "type": "event",
+            "timestamp": 1769770283,
+            "from": {
+                "id": "e15b73e5-2133-9363-1498-f34b4b729f29",
+                "role": 0
+            },
+            "name": "DynamicPlanStepFinished",
+            "channelId": "pva-autonomous",
+            "attachments": [],
+            "replyToId": "00789c5a-44aa-4408-be1f-e69bd8b74912",
+            "value": {
+                "taskDialogId": "P:UniversalSearchTool",
+                "stepId": "9f361deb-0b75-4448-b09d-2d8beda94350",
+                "observation": {
+                    "downloaded_files": [],
+                    "search_result": {
+                        "search_errors": [],
+                        "search_results": [
+                            {
+                                "FileType": "",
+                                "IconUrl": "",
+                                "Name": "NVIDIA GTC 2025 Wrap-Up: 18 New Products to Watch",
+                                "SourceId": "a85c55ba-48c1-436d-8348-90dc48b39d2d",
+                                "Text": "NVIDIA GTC 2025 Wrap-Up: 18 New Products to Watch - The New Stack Hardware / Networking / Operations / Storage NVIDIA GTC 2025 Wrap-Up: 18 New Products to Watch A comprehensive summary of the major compute, networking, storage and partnership announcements from NVIDIA\u2019s biggest event of the year. Apr 18th, 2025 11:00am by Keith Pijanowski Image from Hepha1st0s on Shutterstock. If you follow the tech news, you have read a lot about NVIDIA and its graphics processing units (GPUs). However, it would be incorrect to conclude that NVIDIA is solely focused on GPUs. My biggest revelation from NVIDIA\u2019s GTC 2025 conference last month was that NVIDIA innovates across compute, networking and storage. Most of these innovations are all about AI, but gamers should not be concerned; there is a new RTX chip for you. The new announcements and key technologies that were the spotlight of CEO Jensen Huang \u2019s keynote presentation highlight what NVIDIA is doing across compute, networking, storage and its partnerships. NVIDIA also wants an offering for AI practitioners of all sizes: engineers doing experiments on their desktops; enterprises running AI infrastructure, which NVIDIA sees as a $500 billion opportunity; hyperscalers that need specialized photonic-based networking equipment; and finally, organizations pushing the boundaries of physical AI with robotics. Let\u2019s start with compute, since that is what put NVIDIA on the map with its first gaming GPUs. Compute 1. GeForce RTX 5090 The GeForce RTX 5090 will be the new high-end desktop GPU for gamers and creative professionals. (Did you know that RTX stands for Ray Tracing Texel Extreme? It is a technique used in gaming to simulate realistic lighting and shadows.) Gamers will benefit from the improved latency of ray tracing. It is based on the NVIDIA Blackwell architecture and has 32GB of high-speed Graphics Double Data Rate 7 (GDDR7) memory and 3.4 petaflops of FP4 compute. Compared to the RTX 4090, it is 30% smaller and 30% better at dissipating heat. The bad news is that this GPU has a $1,999 price tag. If you are an AI/machine learning (ML) engineer, you may be tempted to use it for AI experiments and workloads, but before you do, read about DGX Spark (below). MinIO delivers high-performance, Kubernetes-native object storage. Open source, software-defined and S3 compatible, they are optimized for the multicloud. MinIO runs across any public, private, colo or edge cloud and is performant enough for any primary storage workload, from databases to AI/ML. Learn More The latest from MinIO 2. CUDA-X NVIDIA CUDA-X is not a new announcement; it has been an ongoing effort for a while. CUDA-X is a collection of optimized libraries built on CUDA to accelerate AI, high-performance computing (HPC) and data science workloads. These libraries are designed to help developers take full advantage of NVIDIA GPUs for a wide range of applications without needing to write low-level GPU code. Many of these libraries are drop-in replacements for existing libraries that run on a CPU.",
+                                "Type": "AzoresBingUnscopedSearch",
+                                "Url": "https://thenewstack.io/nvidia-gtc-2025-wrap-up-18-new-products-to-watch/"
+                            },
+                            {
+                                "FileType": "",
+                                "IconUrl": "",
+                                "Name": "Everything we know about Nvidia\u0027s new products and partnerships",
+                                "SourceId": "a85c55ba-48c1-436d-8348-90dc48b39d2d",
+                                "Text": "Everything we know about Nvidia\u0027s new products and partnerships Everything we know about Nvidia\u0027s new products and partnerships Shubhangi Goel January 7, 20253 min read Jensen Huang announced a series of new products and collaborations. Patrick T. Fallon for AFP via Getty Images Nvidia\u0027s CEO unveiled new AI products and partnerships at CES in Las Vegas. Nvidia\u0027s new chips target the gaming, robotics, and autonomous vehicles industries. Partnerships with Toyota and others highlight Nvidia\u0027s AI expansion in self-driving tech. Nvidia\u0027s CEO, Jensen Huang, announced a series of new products and partnerships on Monday, flexing the company\u0027s dominance in artificial intelligence across industries. In a keynote speech at the Consumer Electronics Show in Las Vegas, Huang revealed new chips and partnerships in robotics, autonomous cars, and agentic AI. Ahead of the talk, Nvidia\u0027s stock surged 5% on Monday and was edging close to its record. On Tuesday, stocks of Asian suppliers to Nvidia rose: Tokyo Electron was up 11%, while Disco Corp climbed over 7%. Taiwan Semiconductor Manufacturing Company, which manufactures Nvidia\u0027s Blackwell chips, rose as much as 3%. Here are some of the Nvidia\u0027s most important announcements from Huang\u0027s talk: New GeForce 50 series cards Targeting Nvidia\u0027s gaming audience, Huang announced a series of new consumer graphic processing units for gamers, creators, and developers. Until 2022, gaming was the company\u0027s biggest source of revenue \u2014 now, it\u0027s data centers. The chips will use artificial intelligence to create high-quality and life-like images in video game scenes. \u0022As a result of that, you get these amazingly beautiful images that are only possible because we use AIs to learn the texture,\u0022 Huang said in the keynote. He said the GPUs start at $549, and a flagship version, which costs $1,999, will be launched at the end of the month. Self-driving vehicle partnerships Huang announced a partnership with Japanese automaker Toyota, adding to its long list of customers in the autonomous vehicles industry. Toyota, the world\u0027s largest automaker, plans to build its next-generation vehicles on Nvidia hardware and software. These new cars would run Nvidia\u0027s DriveOS operating system, which Huang said has the \u0022highest standard of functional safety.\u0022 Toyota\u0027s shares listed in Tokyo rose close to 4% following Huang\u0027s announcement. \u0022This is going to be a very large industry,\u0022 Huang said about self-driving vehicles. \u0022I predict that this will likely be the first multi-trillion dollar robotics industry.\u0022 Nvidia said that Aurora and Continental have also joined the list of companies building consumer and commercial vehicle fleets on Nvidia\u0027s computing and AI. Bringing AI to Windows computers Huang said the company is bringing AI to personal computers, starting with Windows 11 PCs with Windows Subsystem for Linux. Weiterlesen AGB und Datenschutzerkl\u00E4rung Your Privacy Choices More Info Empfohlene Nachrichtenartikel Wir k\u00F6nnen derzeit keine Nachrichtenartikel laden. Jensen Huang\u0027s CES keynote flexed the company\u0027s dominance in artificial intelligence across industries.",
+                                "Type": "AzoresBingUnscopedSearch",
+                                "Url": "https://finance.yahoo.com/news/everything-know-nvidias-products-partnerships-075627973.html"
+                            },
+                            {
+                                "FileType": "",
+                                "IconUrl": "",
+                                "Name": "Roundup: Nvidia\u2019s impressive list of new and upgraded products at CES",
+                                "SourceId": "a85c55ba-48c1-436d-8348-90dc48b39d2d",
+                                "Text": "Roundup: Nvidia\u0027s impressive list of new and upgraded products at CES - SiliconANGLE UPDATED 11:13 EDT / JANUARY 07 2025 AI Roundup: Nvidia\u2019s impressive list of new and upgraded products at CES GUEST COLUMN by Zeus Kerravala Although the holiday gift-giving season may be over, Nvidia Corp. co-founder and Chief Executive Jensen Huang was in a very generous mood during his Monday keynote address at the CES consumer electronics show in Las Vegas. The leader in accelerated computing, which invented the graphics processing unit more than 25 years ago, still has an insatiable appetite for innovation. Huang (pictured), dressed in a more Vegas version of his customary black leather jacket, kicked off this keynote with a history lesson on how Nvidia went from a company that made video games better to the AI powerhouse it is today. He then shifted into product mode and showcased his company\u2019s continuing leadership in the AI revolution by announcing several new and enhanced products for AI-based robotics, autonomous vehicles, agentic AI and more. Here are the five I felt were most meaningful: Cosmos for world-building Nvidia\u2019s Cosmos platform consists of what the company calls \u201Cstate-of-the-art generative world foundation models, advanced tokenizers, guardrails and an accelerated video processing pipeline\u201D for advancing the development of physical AI capabilities, including autonomous vehicles and robots. Using Nvidia\u2019s world foundation models or WFMs, Cosmos makes it easy for organizations to produce vast amounts of \u201Cphotoreal, physics-based synthetic data\u201D for training and evaluating their existing models. Developers can also fine-tune Cosmos WFMs to build custom models. Physical AI can be very expensive to implement, requiring robots, cars and other systems to be built and trained in real-life scenarios. Cars crash and robots fall, adding cost and time to the process. With Cosmos, everything can simulated virtually, and when the training is complete, the information is uploaded into the physical device. Nvidia is providing Cosmos models under an open model license to help the robotics and AV community work faster and more effectively. Many of the world\u2019s leading physical AI companies use Cosmos to accelerate their work. The Omniverse is expanding Huang also announced new generative AI models and blueprints that expand and further integrate Nvidia Omniverse into physical AI applications. The company said leading software development and professional services firms are leveraging Omniverse to drive the growth of new products and services designed to \u201Caccelerate the next era of industrial AI.\u201D Companies such as Accenture, Microsoft and Siemens are integrating Omniverse into their next-generation software products and professional services. Siemens announced at CES the availability of Teamcenter Digital Reality Viewer, its first Xcelerator application powered by Nvidia\u2019s Omniverse libraries. New blueprints for developers Nvidia debuted four new blueprints for developers to use in building Universal Scene Description (OpenUSD)-based Omniverse digital twins for physical AI.",
+                                "Type": "AzoresBingUnscopedSearch",
+                                "Url": "https://siliconangle.com/2025/01/07/roundup-nvidias-impressive-list-new-upgraded-products-ces/"
+                            }
+                        ]
+                    }
+                },
+                "planUsedOutputs": {},
+                "planIdentifier": "7dbf966f-db63-4a2f-a702-7e124ece87cd",
+                "state": "completed",
+                "hasRecommendations": false,
+                "executionTime": "00:00:01.6193659"
+            }
+        },
+        {
+            "id": "b5b45c37-7d2a-4358-ac8b-de521dc6711b",
+            "type": "endOfConversation",
+            "timestamp": 1769770283,
+            "from": {
+                "id": "e15b73e5-2133-9363-1498-f34b4b729f29",
+                "role": 0
+            },
+            "channelId": "pva-autonomous",
+            "attachments": [],
+            "replyToId": "00789c5a-44aa-4408-be1f-e69bd8b74912"
+        },
+        {
+            "valueType": "DynamicPlanReceived",
+            "id": "ac462144-bab9-4a58-86ba-0362c81677a0",
+            "type": "event",
+            "timestamp": 1769770292,
+            "from": {
+                "id": "e15b73e5-2133-9363-1498-f34b4b729f29",
+                "role": 0
+            },
+            "name": "DynamicPlanReceived",
+            "channelId": "pva-autonomous",
+            "attachments": [],
+            "replyToId": "00789c5a-44aa-4408-be1f-e69bd8b74912",
+            "value": {
+                "steps": [
+                    "P:UniversalSearchTool"
+                ],
+                "isFinalPlan": false,
+                "planIdentifier": "7dbf966f-db63-4a2f-a702-7e124ece87cd"
+            }
+        },
+        {
+            "id": "05777026-ca74-4fa0-9c65-c9b27c7a2340",
+            "type": "event",
+            "timestamp": 1769770292,
+            "from": {
+                "id": "e15b73e5-2133-9363-1498-f34b4b729f29",
+                "role": 0
+            },
+            "name": "DynamicPlanReceivedDebug",
+            "channelId": "pva-autonomous",
+            "attachments": [],
+            "replyToId": "00789c5a-44aa-4408-be1f-e69bd8b74912",
+            "value": {
+                "summary": "",
+                "ask": "Research the Company Nvidia. Focus on only the following topics:\r\n1. Product launches\r\n2. Team changes\r\n3. Strategic moves\r\n4. New and media coverage (filtered for readability and relevance)\r\n\r\nPlease takes my notes into account when performing this research: Need to understand sustainability\r\n\r\n Give the response in modern valid HTML",
+                "planIdentifier": "7dbf966f-db63-4a2f-a702-7e124ece87cd",
+                "isFinalPlan": false
+            }
+        },
+        {
+            "valueType": "DynamicPlanStepTriggered",
+            "id": "5f18a8ae-79fd-40b2-99a1-a0193e6f391b",
+            "type": "event",
+            "timestamp": 1769770292,
+            "from": {
+                "id": "e15b73e5-2133-9363-1498-f34b4b729f29",
+                "role": 0
+            },
+            "name": "DynamicPlanStepTriggered",
+            "channelId": "pva-autonomous",
+            "attachments": [],
+            "replyToId": "00789c5a-44aa-4408-be1f-e69bd8b74912",
+            "value": {
+                "planIdentifier": "7dbf966f-db63-4a2f-a702-7e124ece87cd",
+                "stepId": "1f88348c-ec0e-4fd7-b1dd-7f20cfed6e77",
+                "taskDialogId": "P:UniversalSearchTool",
+                "thought": "Good, I have information about Nvidia\u0027s recent product launches. Now let me search for information about team changes at Nvidia.",
+                "state": 1,
+                "hasRecommendations": false,
+                "type": "KnowledgeSource"
+            }
+        },
+        {
+            "id": "bba4c589-ef3b-44b5-b4cd-d23902dcbb1d",
+            "type": "event",
+            "timestamp": 1769770292,
+            "from": {
+                "id": "e15b73e5-2133-9363-1498-f34b4b729f29",
+                "role": 0
+            },
+            "name": "DynamicPlanStepBindUpdate",
+            "channelId": "pva-autonomous",
+            "attachments": [],
+            "replyToId": "00789c5a-44aa-4408-be1f-e69bd8b74912",
+            "value": {
+                "taskDialogId": "P:UniversalSearchTool",
+                "stepId": "1f88348c-ec0e-4fd7-b1dd-7f20cfed6e77",
+                "arguments": {
+                    "search_keywords": "Nvidia executive changes, leadership team, C-suite appointments, board changes, management updates, 2024, 2025",
+                    "enable_summarization": false,
+                    "search_query": "What are the recent executive team changes and leadership appointments at Nvidia in 2024 and 2025?"
+                },
+                "planIdentifier": "7dbf966f-db63-4a2f-a702-7e124ece87cd"
+            }
+        },
+        {
+            "id": "86a91aa2-72fc-4025-b43e-88c986e86504",
+            "type": "event",
+            "timestamp": 1769770293,
+            "from": {
+                "id": "e15b73e5-2133-9363-1498-f34b4b729f29",
+                "role": 0
+            },
+            "name": "UniversalSearchToolTraceData",
+            "channelId": "pva-autonomous",
+            "attachments": [],
+            "replyToId": "00789c5a-44aa-4408-be1f-e69bd8b74912",
+            "value": {
+                "toolId": "P:UniversalSearchTool",
+                "knowledgeSources": [
+                    "BingUnscopedSearchKnowledge"
+                ],
+                "outputKnowledgeSources": [
+                    "BingUnscopedSearchKnowledge"
+                ],
+                "fullResults": [],
+                "filteredResults": []
+            }
+        },
+        {
+            "id": "edb9b1ad-990e-4151-a64f-213ec89c0629",
+            "type": "event",
+            "timestamp": 1769770293,
+            "from": {
+                "id": "e15b73e5-2133-9363-1498-f34b4b729f29",
+                "role": 0
+            },
+            "name": "DynamicPlanStepFinished",
+            "channelId": "pva-autonomous",
+            "attachments": [],
+            "replyToId": "00789c5a-44aa-4408-be1f-e69bd8b74912",
+            "value": {
+                "taskDialogId": "P:UniversalSearchTool",
+                "stepId": "1f88348c-ec0e-4fd7-b1dd-7f20cfed6e77",
+                "observation": {
+                    "downloaded_files": [],
+                    "search_result": {
+                        "search_errors": [],
+                        "search_results": [
+                            {
+                                "FileType": "",
+                                "IconUrl": "",
+                                "Name": "[News] NVIDIA and Intel Appointed New Executives Related to AI",
+                                "SourceId": "a85c55ba-48c1-436d-8348-90dc48b39d2d",
+                                "Text": "[News] NVIDIA and Intel Appointed New Executives Related to AI Home News [News] NVIDIA and Intel Appointed New Executives Related to AI 2025-07-01 Emerging Technologies / Semiconductors editor News Recently, chip giants NVIDIA and Intel have both announced major leadership changes. While NVIDIA strengthens its dominance in AI computing by attracting top talent, Intel is accelerating its strategic transformation toward AI with executive reshuffles. Two AI Experts Join NVIDIA AI scientists Banghua Zhu and Jiantao Jiao, both undergraduate alumni of Tsinghua University, recently announced their joining of NVIDIA via social media posts, accompanied by photos with NVIDIA\u2019s founder and CEO Jensen Huang. \u201CI\u2019m very excited to share that I will be joining NVIDIA as a Principal Research Scientist!\u201D Zhu wrote. Jiao also confirmed he had joined NVIDIA and expressed his intent to advance the frontiers of Artificial General Intelligence (AGI) and superintelligence, though he did not disclose his specific role. Zhu is currently an Assistant Professor in the Department of Electrical and Computer Engineering at the University of Washington. He earned his B.S. in Electrical and Electronic Engineering from Tsinghua University in 2018 and his Ph.D. in Electrical Engineering and Computer Sciences from the University of California, Berkeley in 2024. In his post\u2019s comment section, Zhu noted he would be joining NVIDIA\u2019s Star Nemotron team, focusing on applied research. The Star Nemotron team develops enterprise AI agents powered by inference and multimodal foundation models. NVIDIA has been rapidly expanding its research team in recent years\u2014by 2024, R\u0026D employees made up more than 60% of its global workforce. The company\u2019s key focus areas include generative AI infrastructure, autonomous systems, and robotics. Jiao is an Assistant Professor in the Departments of Electrical Engineering and Computer Sciences and Statistics at UC Berkeley. In 2011, he received Tsinghua\u2019s top undergraduate scholarship and later pursued a Ph.D. in Electrical Engineering at Stanford University. His research spans generative AI, foundation models, and AI safety. Both Zhu and Jiao indicated they will focus on four major areas: post-training of models, performance evaluation, agent development, and AI infrastructure, with an emphasis on collaborative innovation with the developer community and academia. In addition, they co-founded the generative AI startup Nexusflow in 2023. Nexusflow aims to help enterprises understand cybersecurity data through generative AI. In November last year, the company released the open-source model Athene-V2, with Athene-V2-Chat reportedly rivaling GPT-4o in benchmarks related to conversation, coding, and mathematics. Intel\u2019s Chief Strategy Officer to Step Down by End of June Intel is also undergoing another executive shake-up. Safroadu Yeboah-Amankwah, Intel\u2019s Chief Strategy Officer (CSO), will officially step down on June 30, with part of his responsibilities being assumed by Sachin Katti, the newly appointed Chief Technology and AI Officer.",
+                                "Type": "AzoresBingUnscopedSearch",
+                                "Url": "https://www.trendforce.com/news/2025/07/01/news-nvidia-and-intel-appointed-new-executives-related-to-ai/"
+                            },
+                            {
+                                "FileType": "",
+                                "IconUrl": "",
+                                "Name": "Latest Chief Executive Officer (CEO) Appointments \u0026 Changes in Leading ...",
+                                "SourceId": "a85c55ba-48c1-436d-8348-90dc48b39d2d",
+                                "Text": "Latest Chief Executive Officer (CEO) Appointments \u0026 Changes in Leading Companies \u2013 2025-26 | Intellizence Latest Chief Executive Officer (CEO) Appointments \u0026 Changes in Leading Companies \u2013 2025-26 January 19, 2026 Executive Appointments Intellizence offers news and data about leading companies\u2019 Chief Executive Officer (CEO) appointments, promotions, resignations, terminations, and retirements. Subscribe to the Intellizence CXO Appointments and Changes Dataset for comprehensive data on the latest Chief Executive Officer (CEO) appointments and changes. The following are the latest Chief Executive Officer (CEO) appointments and changes in leading companies. Richard Baker, whose strategic decisions contributed to Saks Global\u2019 s financial turmoil, was forced to step down from the CEO role, with former Neiman Marcus Group chief Geoffroy van Raemdonck taking over as CEO. Attalon, a provider of mission-critical optical and directed energy technologies, has appointed John Bergeron as President and Chief Executive Officer. IDEXX Laboratories, a global leader in pet healthcare innovation, has announced the promotion of Michael (Mike) Erickson to President and Chief Executive Officer. Bed Bath \u0026 Beyond names insider Marcus Lemonis as CEO. AdventHealth has named Brett Spenst as Senior Executive Officer and David Weis as President and CEO to guide its operations in the Rocky Mountain region. JLL names Michael Colacino CEO of Americas Leasing Advisory. American International Group (AIG) has appointed Eric Andersen as president and CEO-elect, succeeding Peter Zaffino, who plans to transition to executive chair and retire as CEO by mid-year 2026. McGraw-Hill, a leading global provider of education solutions, has appointed Philip Moyer as the company\u2019s President and CEO, succeeding Simon Allen, who will retire. BP appoints Woodside Energy\u2019s Meg O\u2019Neill as new CEO, succeeding Murray Auchincloss. LVMH has named Laura Burdese as the next CEO of Bvlgari. Quantum Computing, an innovative, quantum optics and integrated photonics technology company, has appointed Dr. Yuping Huang as Chief Executive Officer. Mozilla has appointed Anthony Enzor-DeMeo as its new Chief Executive Officer. Mortgage giant Freddie Mac has appointed Kenny M. Smith as its Chief Executive Officer. Lululemon Athletica CEO Calvin McDonald to step down in January 2026. The company named its finance chief, Meghan Frank, and chief commercial officer Andr\u00E9 Maestrini as co-interim CEOs. HSBC appoints Jason Henderson as Chief Executive Officer for the U.S. Klaviyo appoints Chano Fern\u00E1ndez as co-CEO, joining Co-Founder and co-CEO Andrew Bialecki. BMW named Milan Nedeljkovic as its next CEO, succeeding Oliver Zipse, as the German automaker bets on a new generation of electric cars to counter U.S. tariffs, Chinese competition, and Tesla. NTT Data taps Bratin Saha as CEO of new AI arm AIVista in Silicon Valley. Nancy L. Pierce has been appointed CEO of GEICO. Jan Pilbauer has been appointed CEO of Revolut Canada. Binance has appointed its cofounder, Yi He, as co-CEO, joining Richard Teng in a new dual-leadership model.",
+                                "Type": "AzoresBingUnscopedSearch",
+                                "Url": "https://intellizence.com/insights/executive-appointments/latest-ceo-changes-and-appointments/"
+                            },
+                            {
+                                "FileType": "",
+                                "IconUrl": "",
+                                "Name": "The 12 Executives Behind Nvidia\u2019s Unprecedented A.I. Domination",
+                                "SourceId": "a85c55ba-48c1-436d-8348-90dc48b39d2d",
+                                "Text": "The 12 Executives Behind Nvidia\u2019s Unprecedented A.I. Domination | Observer Business \u2022 Technology The 12 Executives Behind Nvidia\u2019s Unprecedented A.I. Domination Jensen Huang, CEO and co-founder of Nvidia, has more than 60 direct reports and doesn\u0027t believe in one-on-one meetings. By Alexandra Tremayne-Pengelly \u2022 11/13/24 6:06pm Nvidia\u2019s success has made its CEO, Jensen Huang, one of the world\u2019s wealthiest people. Justin Sullivan/Getty Images Above a table in a San Jose, Calif., Denny\u2019s hangs a plaque that reads: \u201CThe booth that launched a $1 trillion company.\u201D The breakfast spot is where, in 1993, engineers Jensen Huang, Chris Malachowsky and Curtis Priem founded the technology company Nvidia. As evidenced by the chain\u2019s celebratory plaque, Nvidia surpassed the $1 trillion mark last year. Today, the company\u2019s dominance in the A.I. revolution has boosted its market cap to nearly $3.6 trillion, making it the world\u2019s most valuable publicly traded company. By clicking submit, you agree to our \u003Ca href=\u0022http://observermedia.com/terms\u0022\u003Eterms of service\u003C/a\u003E and acknowledge we may use your information to send you emails, product samples, and promotions on this website and other properties. You can opt out anytime. See all of our newsletters Despite its seemingly rapid rise, Nvidia\u2019s trajectory has been in the making for some time. While the company started off with a vision to reimagine realistic 3D graphics with chips known as graphics processing units (GPUs), it faced several pitfalls along the way\u2014including a graphics format issue in 1996 that forced Huang, the company\u2019s CEO, to lay off more than half of its employees Three years later, Nvidia launched the industry\u2019s first GPU, the GeForce 256, and became a major player in computer graphics and gaming. Despite its success in that industry, Huang decided to pivot toward A.I. more than a decade ago in the hopes that the nascent technology would take off. His bet has paid off handsomely, with Big Tech players like Microsoft, Meta, Google and Amazon now spending billions of dollars on the Nvidia chips used to power their generative A.I. models. Besides a penchant for leather jackets, Huang is known for his unique leadership style\u2014his executive team contains more than 60 people, all of whom report directly to the CEO. \u201C It\u2019s not conventional, but I\u2019m certain that it\u2019s the best practice,\u201D Huang told Patrick Collison, CEO of Stripe, of the structure earlier this year. In addition to Nvidia\u2019s innovation in A.I., data centers and gaming, the company is also a powerhouse in visualization and automotive technologies. Here\u2019s a look at some of the top leaders helping Nvidia ride the A.I. wave to unprecedented heights: Jensen Huang, CEO Huang has served as the CEO and president of Nvidia since its establishment. He owns around 3 percent of the company and has seen his personal net worth swell to an estimated $128 billion over the years, placing Huang among the ten wealthiest people in the world. Huang, who earned a Bachelor of Science from Oregon State University and a master\u2019s in electrical engineering from Stanford, previously worked at companies like LSI Logic and Advanced Micro Devices.",
+                                "Type": "AzoresBingUnscopedSearch",
+                                "Url": "https://observer.com/2024/11/executives-behind-nvidia-ai-domination/"
+                            }
+                        ]
+                    }
+                },
+                "planUsedOutputs": {},
+                "planIdentifier": "7dbf966f-db63-4a2f-a702-7e124ece87cd",
+                "state": "completed",
+                "hasRecommendations": false,
+                "executionTime": "00:00:01.1379943"
+            }
+        },
+        {
+            "id": "d440dbf4-c68b-4032-90d6-0d57557a49b1",
+            "type": "endOfConversation",
+            "timestamp": 1769770293,
+            "from": {
+                "id": "e15b73e5-2133-9363-1498-f34b4b729f29",
+                "role": 0
+            },
+            "channelId": "pva-autonomous",
+            "attachments": [],
+            "replyToId": "00789c5a-44aa-4408-be1f-e69bd8b74912"
+        },
+        {
+            "valueType": "DynamicPlanReceived",
+            "id": "b594bfbf-c158-42ad-8a50-c0e9bbcd84e4",
+            "type": "event",
+            "timestamp": 1769770300,
+            "from": {
+                "id": "e15b73e5-2133-9363-1498-f34b4b729f29",
+                "role": 0
+            },
+            "name": "DynamicPlanReceived",
+            "channelId": "pva-autonomous",
+            "attachments": [],
+            "replyToId": "00789c5a-44aa-4408-be1f-e69bd8b74912",
+            "value": {
+                "steps": [
+                    "P:UniversalSearchTool"
+                ],
+                "isFinalPlan": false,
+                "planIdentifier": "7dbf966f-db63-4a2f-a702-7e124ece87cd"
+            }
+        },
+        {
+            "id": "d3a2fba2-f639-409f-84bb-880d2145e9dc",
+            "type": "event",
+            "timestamp": 1769770300,
+            "from": {
+                "id": "e15b73e5-2133-9363-1498-f34b4b729f29",
+                "role": 0
+            },
+            "name": "DynamicPlanReceivedDebug",
+            "channelId": "pva-autonomous",
+            "attachments": [],
+            "replyToId": "00789c5a-44aa-4408-be1f-e69bd8b74912",
+            "value": {
+                "summary": "",
+                "ask": "Research the Company Nvidia. Focus on only the following topics:\r\n1. Product launches\r\n2. Team changes\r\n3. Strategic moves\r\n4. New and media coverage (filtered for readability and relevance)\r\n\r\nPlease takes my notes into account when performing this research: Need to understand sustainability\r\n\r\n Give the response in modern valid HTML",
+                "planIdentifier": "7dbf966f-db63-4a2f-a702-7e124ece87cd",
+                "isFinalPlan": false
+            }
+        },
+        {
+            "valueType": "DynamicPlanStepTriggered",
+            "id": "fb66c990-cfe5-45bc-b02e-11ff1f831fdf",
+            "type": "event",
+            "timestamp": 1769770300,
+            "from": {
+                "id": "e15b73e5-2133-9363-1498-f34b4b729f29",
+                "role": 0
+            },
+            "name": "DynamicPlanStepTriggered",
+            "channelId": "pva-autonomous",
+            "attachments": [],
+            "replyToId": "00789c5a-44aa-4408-be1f-e69bd8b74912",
+            "value": {
+                "planIdentifier": "7dbf966f-db63-4a2f-a702-7e124ece87cd",
+                "stepId": "3fdc4fad-446f-407f-b66c-4d86d1c4fda1",
+                "taskDialogId": "P:UniversalSearchTool",
+                "thought": "Good, I have information about team changes. Now let me search for Nvidia\u0027s strategic moves and partnerships.",
+                "state": 1,
+                "hasRecommendations": false,
+                "type": "KnowledgeSource"
+            }
+        },
+        {
+            "id": "edb971cd-340c-4185-aabe-7ff6b0b6bbab",
+            "type": "event",
+            "timestamp": 1769770300,
+            "from": {
+                "id": "e15b73e5-2133-9363-1498-f34b4b729f29",
+                "role": 0
+            },
+            "name": "DynamicPlanStepBindUpdate",
+            "channelId": "pva-autonomous",
+            "attachments": [],
+            "replyToId": "00789c5a-44aa-4408-be1f-e69bd8b74912",
+            "value": {
+                "taskDialogId": "P:UniversalSearchTool",
+                "stepId": "3fdc4fad-446f-407f-b66c-4d86d1c4fda1",
+                "arguments": {
+                    "search_keywords": "Nvidia strategic partnerships, acquisitions, business strategy, AI initiatives, market expansion, 2024, 2025",
+                    "enable_summarization": false,
+                    "search_query": "What are Nvidia\u0027s major strategic moves, partnerships and acquisitions in 2024 and 2025?"
+                },
+                "planIdentifier": "7dbf966f-db63-4a2f-a702-7e124ece87cd"
+            }
+        },
+        {
+            "id": "b77217b9-9659-48b9-a478-bded6fed378b",
+            "type": "event",
+            "timestamp": 1769770301,
+            "from": {
+                "id": "e15b73e5-2133-9363-1498-f34b4b729f29",
+                "role": 0
+            },
+            "name": "UniversalSearchToolTraceData",
+            "channelId": "pva-autonomous",
+            "attachments": [],
+            "replyToId": "00789c5a-44aa-4408-be1f-e69bd8b74912",
+            "value": {
+                "toolId": "P:UniversalSearchTool",
+                "knowledgeSources": [
+                    "BingUnscopedSearchKnowledge"
+                ],
+                "outputKnowledgeSources": [
+                    "BingUnscopedSearchKnowledge"
+                ],
+                "fullResults": [],
+                "filteredResults": []
+            }
+        },
+        {
+            "id": "f9d13d48-21b1-46df-8f10-0c7189a5f87c",
+            "type": "event",
+            "timestamp": 1769770301,
+            "from": {
+                "id": "e15b73e5-2133-9363-1498-f34b4b729f29",
+                "role": 0
+            },
+            "name": "DynamicPlanStepFinished",
+            "channelId": "pva-autonomous",
+            "attachments": [],
+            "replyToId": "00789c5a-44aa-4408-be1f-e69bd8b74912",
+            "value": {
+                "taskDialogId": "P:UniversalSearchTool",
+                "stepId": "3fdc4fad-446f-407f-b66c-4d86d1c4fda1",
+                "observation": {
+                    "downloaded_files": [],
+                    "search_result": {
+                        "search_errors": [],
+                        "search_results": [
+                            {
+                                "FileType": "",
+                                "IconUrl": "",
+                                "Name": "Nvidia\u0027s Strategic Acquisition Engine: Building an AI Empire Through ...",
+                                "SourceId": "a85c55ba-48c1-436d-8348-90dc48b39d2d",
+                                "Text": "Nvidia\u0027s Strategic Acquisition Engine: Building an AI Empire Through Calculated Consolidation - CorpDev.Org Nvidia\u2019s Strategic Acquisition Engine: Building an AI Empire Through Calculated Consolidation June 28, 2025 By CorpDev Nvidia has executed a meticulously orchestrated acquisition strategy since 2019 to cement its dominance in artificial intelligence infrastructure, spending over $8 billion across 17\u002B transactions to vertically integrate critical technologies spanning networking, model optimization, edge computing, and cloud orchestration. The Mellanox acquisition ($6.9B) established foundational data center interconnect technology now generating $13B\u002B annually [4] [5], while recent Israeli-focused deals including Run:ai ($700M), Deci ($300M), and Shoreline.io ($100M) demonstrate targeted expansion into AI workload management and efficiency optimization [9] [12] [13]. This acquisition framework systematically addresses GPU utilization bottlenecks while expanding Nvidia\u2019s reach into edge deployment (OmniML), autonomous systems (DeepMap), and cloud-native infrastructure (Cumulus/Brev.dev) [6] [7] [14] [15], creating an end-to-end stack that competitors like Intel and AMD struggle to replicate due to integration failures and regulatory constraints [3] [5] [8]. The cumulative effect positions Nvidia not merely as a hardware vendor but as the architectural controller of next-generation AI infrastructure. Seasoned CorpDev / M\u0026A / PE expertise Strategic Acquisition Framework: Vertical Integration Targets Data Center Foundation: The Mellanox Blueprint The $6.9 billion Mellanox acquisition in 2019 established Nvidia\u2019s strategic template: targeting market-leading Israeli infrastructure technology with proven enterprise adoption. Mellanox\u2019s InfiniBand and Ethernet solutions provided the critical networking layer for GPU clusters, reducing data transfer latency by up to 90% in AI workloads [4]. Unlike Intel\u2019s failed Habana Labs integration, Nvidia preserved Mellanox\u2019s operational autonomy while deeply integrating its technology into the CUDA ecosystem, resulting in revenue growth from $1.3B (2019) to $13B\u002B (2025) [5]. This success demonstrated Nvidia\u2019s ability to absorb complex infrastructure companies while accelerating their R\u0026D output\u2014a capability later replicated in Cumulus Networks\u2019 acquisition for software-defined networking (2020) and Bright Computing\u2019s cluster management tools (2022) [1] [7]. The Mellanox integration became the operational blueprint for subsequent transactions, proving that Nvidia could successfully absorb companies at scale without disrupting innovation pipelines. AI Optimization Layer: The Israeli Efficiency Engine Nvidia\u2019s 2024 Israeli acquisition spree\u2014Run:ai ($700M), Deci ($300M), and Shoreline.io ($100M)\u2014represents a strategic pivot toward maximizing GPU utilization economics. Run:ai\u2019s Kubernetes-based orchestration platform enables dynamic partitioning of GPU resources across multiple AI workloads, increasing hardware utilization rates by 30-50% for enterprise customers [12].",
+                                "Type": "AzoresBingUnscopedSearch",
+                                "Url": "https://www.corpdev.org/2025/06/28/nvidias-strategic-acquisition-engine-building-an-ai-empire-through-calculated-consolidation/"
+                            },
+                            {
+                                "FileType": "",
+                                "IconUrl": "",
+                                "Name": "Nvidia\u0027s Strategic Partnerships: Fueling AI Infrastructure Dominance ...",
+                                "SourceId": "a85c55ba-48c1-436d-8348-90dc48b39d2d",
+                                "Text": "Nvidia\u0027s Strategic Partnerships: Fueling AI Infrastructure Dominance and Revenue Acceleration News / Information Technology / NVDA / Articles Details Nvidia\u0027s Strategic Partnerships: Fueling AI Infrastructure Dominance and Revenue Acceleration Generated by AI Agent Julian Cruz Tuesday, Sep 23, 2025 12:30 pm ET 2min read MSFT-- NVDA-- AI Podcast: Your News, Now Playing Aime Summary Overview The 5 Ws Opposite Sides Infobox - Nvidia strengthens AI infrastructure dominance through landmark partnerships with OpenAI, Microsoft, Google, and Oracle, securing $100B-$300B in strategic investments. - OpenAI collaboration deploys 10 gigawatts of NVIDIA systems by 2026, while Microsoft\u0027s 485,000 GPU purchases and Blackwell integration drive 56% YoY data center revenue growth. - Google Cloud and Oracle alliances expand AI ecosystem reach, with Blackwell-powered cloud infrastructure and zettascale superclusters enabling trillion-parameter models. - FY2025 revenue hits $130.5B (114.2% YoY growth), validating Nvidia\u0027s ecosystem-centric strategy as AI infrastructure market targets $4T valuation by 2026. In the rapidly evolving AI infrastructure landscape, Nvidia NVDA-- has emerged as an unrivaled leader, leveraging strategic partnerships to accelerate revenue growth and solidify its market dominance. By aligning with industry titans like OpenAI, Microsoft MSFT--, Google, and Oracle, the company is not only capitalizing on the AI boom but also reshaping the global infrastructure ecosystem. OpenAI: A $100 Billion Bet on the Future of AI Nvidia\u0027s landmark partnership with OpenAI represents a transformative leap in AI infrastructure. The agreement involves deploying 10 gigawatts of NVIDIA systems to power OpenAI\u0027s next-generation models, with the first gigawatt operational by late 2026 using the Vera Rubin platform . To fund this, Nvidia has committed up to $100 billion in phased investments tied to infrastructure deployment . This collaboration underscores Nvidia\u0027s role as the go-to provider for cutting-edge AI hardware, while OpenAI gains access to unparalleled computational resources. The partnership also reinforces Nvidia\u0027s long-standing relationship with OpenAI, which has been foundational to AI advancements since 2016 . Microsoft: Scaling AI with Azure and Blackwell Microsoft\u0027s $80 billion investment in 2025 data centers is a major catalyst for Nvidia\u0027s revenue acceleration. As Microsoft\u0027s largest customer, Nvidia benefits from the tech giant\u0027s aggressive AI infrastructure spending, which includes 485,000 GPUs purchased in 2024 alone . The integration of Nvidia\u0027s Grace Blackwell Superchip into Azure and the deployment of NVIDIA DGX Cloud with Microsoft Fabric streamline AI model development and inference . Additionally, Microsoft\u0027s adoption of the GB200 and Quantum-X800 InfiniBand enables trillion-parameter foundation models, further cementing the partnership\u0027s strategic value . Google Cloud and Oracle: Expanding the AI Ecosystem Nvidia\u0027s collaboration with Google Cloud has driven 93% year-over-year data center revenue growth in Q4 FY2025, with the Blackwell platform now powering hyperscale cloud providers .",
+                                "Type": "AzoresBingUnscopedSearch",
+                                "Url": "https://www.ainvest.com/news/nvidia-strategic-partnerships-fueling-ai-infrastructure-dominance-revenue-acceleration-2509/"
+                            },
+                            {
+                                "FileType": "",
+                                "IconUrl": "",
+                                "Name": "FinancialContent - Beyond Chips: NVIDIA Forges Multi-Trillion Dollar AI ...",
+                                "SourceId": "a85c55ba-48c1-436d-8348-90dc48b39d2d",
+                                "Text": "FinancialContent - Beyond Chips: NVIDIA Forges Multi-Trillion Dollar AI Dominance Through Strategic Partnerships and Relentless Innovation Markets: Overview News Currencies International Treasuries Beyond Chips: NVIDIA Forges Multi-Trillion Dollar AI Dominance Through Strategic Partnerships and Relentless Innovation By: MarketMinute September 17, 2025 at 12:25 PM EDT NVIDIA (NASDAQ: NVDA) is aggressively positioning itself at the epicenter of a looming multi-trillion-dollar global AI factory buildout, extending its influence far beyond its renowned GPU hardware. Through a series of audacious strategic partnerships, colossal infrastructure investments, and an unrelenting product roadmap stretching through 2028, the Santa Clara-based tech giant is cementing its role as the foundational enabler of the artificial intelligence era. These initiatives underscore a profound shift in NVIDIA\u0027s business model, transforming it into an indispensable AI infrastructure and computing platform provider, with profound implications for the global technology landscape and public markets. The company\u0027s strategic maneuverings signal a clear intent to capture and sustain leadership in the burgeoning AI economy. By forging deep alliances with hyperscalers, cloud service providers, and sovereign nations, and by continually pushing the boundaries of hardware innovation, NVIDIA is not merely supplying components; it is architecting the very infrastructure upon which the future of AI will be built. This proactive stance, backed by CEO Jensen Huang\u0027s ambitious market projections, suggests a sustained period of growth and influence for NVIDIA, as nations and enterprises worldwide race to integrate advanced AI capabilities. NVIDIA\u0027s AI Power Play: Billions in Deals and a Roadmap to 2028 NVIDIA\u0027s current market position is a direct result of meticulously planned strategic initiatives and substantial financial commitments. A cornerstone of its expanding influence is a significant deal with Microsoft (NASDAQ: MSFT) and Nebius, an AI-focused infrastructure provider. This agreement, valued between $17.4 billion and $19.4 billion over five years, will see Nebius supply Microsoft with advanced GPU-powered computing infrastructure, with deliveries slated to begin in late 2025. NVIDIA benefits immensely from this arrangement, not only due to Nebius\u0027s heavy reliance on NVIDIA GPUs but also through NVIDIA\u0027s own equity stake in the Amsterdam-based \u0022neocloud\u0022 provider. This partnership starkly illustrates the surging demand for AI computing power and unequivocally establishes NVIDIA\u0027s pivotal role within the AI ecosystem. Beyond individual deals, NVIDIA is making substantial, coordinated investments in national AI infrastructures. In the United Kingdom, for instance, NVIDIA is collaborating with partners such as CoreWeave, Microsoft, and Nscale in a collective investment of up to \u00A311 billion to establish the nation\u0027s next generation of AI infrastructure. Key initiatives under this umbrella include the construction and operation of \u0022AI factories\u0022 equipped with up to 120,000 NVIDIA Blackwell Ultra GPUs in local data centers by the end of 2026\u2014a rollout that represents the largest AI infrastructure deployment in UK history.",
+                                "Type": "AzoresBingUnscopedSearch",
+                                "Url": "https://markets.financialcontent.com/stocks/article/marketminute-2025-9-17-beyond-chips-nvidia-forges-multi-trillion-dollar-ai-dominance-through-strategic-partnerships-and-relentless-innovation"
+                            }
+                        ]
+                    }
+                },
+                "planUsedOutputs": {},
+                "planIdentifier": "7dbf966f-db63-4a2f-a702-7e124ece87cd",
+                "state": "completed",
+                "hasRecommendations": false,
+                "executionTime": "00:00:01.1268784"
+            }
+        },
+        {
+            "id": "760cd1eb-c1ec-4b35-a65f-61b8d624d48b",
+            "type": "endOfConversation",
+            "timestamp": 1769770301,
+            "from": {
+                "id": "e15b73e5-2133-9363-1498-f34b4b729f29",
+                "role": 0
+            },
+            "channelId": "pva-autonomous",
+            "attachments": [],
+            "replyToId": "00789c5a-44aa-4408-be1f-e69bd8b74912"
+        },
+        {
+            "valueType": "DynamicPlanReceived",
+            "id": "868a6eb0-9703-4685-8a67-0966cdb5a414",
+            "type": "event",
+            "timestamp": 1769770308,
+            "from": {
+                "id": "e15b73e5-2133-9363-1498-f34b4b729f29",
+                "role": 0
+            },
+            "name": "DynamicPlanReceived",
+            "channelId": "pva-autonomous",
+            "attachments": [],
+            "replyToId": "00789c5a-44aa-4408-be1f-e69bd8b74912",
+            "value": {
+                "steps": [
+                    "P:UniversalSearchTool"
+                ],
+                "isFinalPlan": false,
+                "planIdentifier": "7dbf966f-db63-4a2f-a702-7e124ece87cd"
+            }
+        },
+        {
+            "id": "14f6fbf6-1392-4c11-bff9-f64674641f90",
+            "type": "event",
+            "timestamp": 1769770308,
+            "from": {
+                "id": "e15b73e5-2133-9363-1498-f34b4b729f29",
+                "role": 0
+            },
+            "name": "DynamicPlanReceivedDebug",
+            "channelId": "pva-autonomous",
+            "attachments": [],
+            "replyToId": "00789c5a-44aa-4408-be1f-e69bd8b74912",
+            "value": {
+                "summary": "",
+                "ask": "Research the Company Nvidia. Focus on only the following topics:\r\n1. Product launches\r\n2. Team changes\r\n3. Strategic moves\r\n4. New and media coverage (filtered for readability and relevance)\r\n\r\nPlease takes my notes into account when performing this research: Need to understand sustainability\r\n\r\n Give the response in modern valid HTML",
+                "planIdentifier": "7dbf966f-db63-4a2f-a702-7e124ece87cd",
+                "isFinalPlan": false
+            }
+        },
+        {
+            "valueType": "DynamicPlanStepTriggered",
+            "id": "45923908-de20-4f4b-a837-6ccb8499ba0f",
+            "type": "event",
+            "timestamp": 1769770308,
+            "from": {
+                "id": "e15b73e5-2133-9363-1498-f34b4b729f29",
+                "role": 0
+            },
+            "name": "DynamicPlanStepTriggered",
+            "channelId": "pva-autonomous",
+            "attachments": [],
+            "replyToId": "00789c5a-44aa-4408-be1f-e69bd8b74912",
+            "value": {
+                "planIdentifier": "7dbf966f-db63-4a2f-a702-7e124ece87cd",
+                "stepId": "df75bd89-19cf-4376-b0f0-fb33411e119f",
+                "taskDialogId": "P:UniversalSearchTool",
+                "thought": "Great, I have information about strategic moves and partnerships. Now let me search for news and media coverage about Nvidia, particularly focusing on sustainability aspects as the user requested.",
+                "state": 1,
+                "hasRecommendations": false,
+                "type": "KnowledgeSource"
+            }
+        },
+        {
+            "id": "e9468cf5-1cd4-489f-a0c0-483bcf7a8597",
+            "type": "event",
+            "timestamp": 1769770308,
+            "from": {
+                "id": "e15b73e5-2133-9363-1498-f34b4b729f29",
+                "role": 0
+            },
+            "name": "DynamicPlanStepBindUpdate",
+            "channelId": "pva-autonomous",
+            "attachments": [],
+            "replyToId": "00789c5a-44aa-4408-be1f-e69bd8b74912",
+            "value": {
+                "taskDialogId": "P:UniversalSearchTool",
+                "stepId": "df75bd89-19cf-4376-b0f0-fb33411e119f",
+                "arguments": {
+                    "search_keywords": "Nvidia sustainability, environmental impact, green AI, energy efficiency, carbon footprint, ESG, data center sustainability",
+                    "enable_summarization": false,
+                    "search_query": "What is Nvidia\u0027s sustainability strategy and environmental initiatives in AI and data centers?"
+                },
+                "planIdentifier": "7dbf966f-db63-4a2f-a702-7e124ece87cd"
+            }
+        },
+        {
+            "id": "9df092df-4591-45ac-8c6a-897d42e24755",
+            "type": "event",
+            "timestamp": 1769770309,
+            "from": {
+                "id": "e15b73e5-2133-9363-1498-f34b4b729f29",
+                "role": 0
+            },
+            "name": "UniversalSearchToolTraceData",
+            "channelId": "pva-autonomous",
+            "attachments": [],
+            "replyToId": "00789c5a-44aa-4408-be1f-e69bd8b74912",
+            "value": {
+                "toolId": "P:UniversalSearchTool",
+                "knowledgeSources": [
+                    "BingUnscopedSearchKnowledge"
+                ],
+                "outputKnowledgeSources": [
+                    "BingUnscopedSearchKnowledge"
+                ],
+                "fullResults": [],
+                "filteredResults": []
+            }
+        },
+        {
+            "id": "b20edf5e-45da-44f4-a0b3-60c45c324dc4",
+            "type": "event",
+            "timestamp": 1769770309,
+            "from": {
+                "id": "e15b73e5-2133-9363-1498-f34b4b729f29",
+                "role": 0
+            },
+            "name": "DynamicPlanStepFinished",
+            "channelId": "pva-autonomous",
+            "attachments": [],
+            "replyToId": "00789c5a-44aa-4408-be1f-e69bd8b74912",
+            "value": {
+                "taskDialogId": "P:UniversalSearchTool",
+                "stepId": "df75bd89-19cf-4376-b0f0-fb33411e119f",
+                "observation": {
+                    "downloaded_files": [],
+                    "search_result": {
+                        "search_errors": [],
+                        "search_results": [
+                            {
+                                "FileType": "",
+                                "IconUrl": "",
+                                "Name": "What is Nvidia\u0027s Sustainable AI Chip Strategy, And How Are Channel ...",
+                                "SourceId": "a85c55ba-48c1-436d-8348-90dc48b39d2d",
+                                "Text": "What is Nvidia\u0027s Sustainable AI Chip Strategy, And How Are Channel Partners Involved? - Sustainable Tech Partner for IT Service Providers What is Nvidia\u0027s Sustainable AI Chip Strategy, And How Are Channel Partners Involved? December 26, 2025 by Joe Panettieri What is Nvidia\u0027s AI chip strategy -- especially as it pertains to shipping Blackwell Ultra GPUs while balancing data center scalability, energy efficiency and sustainability? Glad you asked. Jensen Huang, CEO and co-founder, Nvidia Nvidia\u0027s next-generation AI GPU, known as Blackwell, continues to gain momentum in 2025. And a next-generation approach, called Blackwell Ultra, came into focus as of March 2025. The company\u0027s overall GPU and sustainability message goes something like this: CEO Jensen Huang touts the energy efficiency of Nvidia\u0027s GPUs for AI data centers, stating that the GPUs are \u0022typically 20X more energy efficient for certain AI and HPC workloads than traditional CPUs.\u0022 Huang told Wall Street in August 2024: \u0022We have to continue to drive the generational performance up quite significantly, so we can drive down the energy consumed and drive down the cost necessary to do it. Blackwell provides 3 times to 5 times more AI throughput in a power-limited data center than Hopper.\u0022 Numerous climate tech startups leverage Nvidia\u0027s GPUs and the Earth-2 digital twin platform for their applications. Nvidia publishes an annual Corporate Responsibility Report with various Scope 1, Scope 2, Scope 3 and renewable energy data points. Still, we don\u0027t know if Nvidia has actually set a net-zero deadline for its own business. Net0Tracker says no such goal has been announced. Josh Parker is head of sustainability as of August 2023. Joshua Parker, head of sustainability, Nvidia This regularly updated blog tracks Nvidia\u0027s overall sustainability strategy -- both internally, and for the chip company\u0027s partners and customers. So check back regularly for timeline updates below. AI Data Centers and Energy Consumption: Some Context First, the big picture: Some critics worry about AI-centric data centers demanding more and more of the world\u0027s energy. To wit, AI could consume up to 3.5% of the world\u2019s electricity by 2030, Gartner predicts. In terms of current projects,\u00A073% of IT buyers are not completely prepared for the energy requirements of AI, according to survey findings from Pure Storage and Wakefield Research. Moreover, 89% of IT buyers found ESG goals more difficult to meet as a result of upgrades to their IT infrastructure for AI adoption, Pure Storage and Wakefield added. Sam Altman, CEO, OpenAI: Investing in energy startups that power AI data centers Amid that backdrop, technology companies, utilities, and venture capital firms are investing billions of dollars into hardware, software and infrastructure that improves renewable energy and storage, energy efficiency, carbon reduction and more. One example involves OpenAI CEO Sam Altman investing in Exowatt -- a renewable energy startup that wants to offer cost-effective power for generative AI applications and data centers",
+                                "Type": "AzoresBingUnscopedSearch",
+                                "Url": "https://sustainabletechpartner.com/vertical-market/technology/nvidia-ai-chips-energy-efficiency-data-center-sustainability-and-net-zero-reality-checks/"
+                            },
+                            {
+                                "FileType": "",
+                                "IconUrl": "",
+                                "Name": "Corporate Sustainability - NVIDIA",
+                                "SourceId": "a85c55ba-48c1-436d-8348-90dc48b39d2d",
+                                "Text": "Corporate Sustainability | NVIDIA AI Enhanced Corporate Sustainability Our innovations in AI and accelerated computing are setting new standards for environmental responsibility while powering a greener, more sustainable future. FY25 Sustainability Report Energy, Efficiency, and Climate #1 Most Efficient Supercomputer NVIDIA powers the top supercomputer on the November 2024 Green500 list. 50x\u002B Greater Energy Efficiency NVIDIA Blackwell GPUs are generally over 50x more energy efficient than traditional CPUs for LLM AI inference workloads. 30% Less Power Consumption NVIDIA DPUs can reduce power consumption by offloading essential data center networking and infrastructure functions from less-efficient CPUs. Achieving 100% Renewable Electricity In FY25, we purchased or generated enough renewable electricity to match 100% of our global electricity usage. By delivering on this commitment, we\u2019re managing our emissions in line with prevalent climate science standards. FY25 Sustainability Report Social Impact Providing Opportunity for All Explore Inclusion at NVIDIA Giving Back to Our Communities Read About Our Foundation Where Employees Come to Do Their Life\u2019s Work We were ranked #4 on Glassdoor\u2019s Best Places to Work and #5 on the Fortune 100 Best Companies to Work For lists for 2025. Our employees tend to come and stay; about one in five have been with NVIDIA for a decade or longer. Find more information and previous reports. Sustainability Disclosures and Resources Climate Action We\u2019re working with companies worldwide to apply AI\u2019s revolutionary capabilities to save energy and adapt to climate change. See All Climate News November 20, 2025 Gordon Bell Prize Winners Push Open Science Boundaries With NVIDIA-Powered Supercomputers Five finalists for the esteemed high-performance computing award have achieved breakthroughs in climate modeling, fluid simulation and more with the Alps, JUPITER and Perlmutter supercomputers \u2014 with two winners taking home the prize. October 21, 2025 UC Santa Cruz Maps Coastal Flooding With NVIDIA Accelerated Computing Coastal communities in the U.S. have a 26% chance of flooding within a 30-year period. This percentage is expected to increase due to climate-change-driven sea-level rise, making these areas even more vulnerable. Michael Beck, professor and director of the UC Santa Cruz Center for Coastal Climate Resilience, focuses on modeling and mapping the benefits of    Read Article September 23, 2025 At Climate Week NYC, NVIDIA Details AI\u2019s Key Role in Energy Efficiency Energy efficiency in large language model inference has improved 100,000x in the past 10 years \u2014 demonstrating that accelerated computing is sustainable computing. At Climate Week NYC, taking place through Sept. 26 in New York City, NVIDIA is showcasing how accelerated computing is propelling energy savings and advancing climate research. The summit brings together researchers,    Read Article NVIDIA empowers employees to do their life\u2019s work and create positive change in the world.",
+                                "Type": "AzoresBingUnscopedSearch",
+                                "Url": "https://www.nvidia.com/en-us/sustainability/"
+                            },
+                            {
+                                "FileType": "",
+                                "IconUrl": "",
+                                "Name": "NVIDIA\u2019s top ESG priority: Slash the power gobbled by its AI chips",
+                                "SourceId": "a85c55ba-48c1-436d-8348-90dc48b39d2d",
+                                "Text": "NVIDIA\u2019s top ESG priority: Slash the power gobbled by its AI chips Save $1,200 on Trellis Impact 26 \u2014 where innovation powers sustainable business. Prices increase Jan. 16. Technology NVIDIA\u2019s top ESG priority: Slash the power gobbled by its AI chips The company\u2019s emissions for operations and energy use are tiny compared with the carbon footprint from making and running its chips. By Heather Clancy October 1, 2025 NVIDIA\u0027s initial corporate social responsibility strategy centered mainly on human rights, supply chain issues and philanthropy. Source: NVIDIA Key Takeaways: NVIDIA\u2019s first validated, science-based targets were disclosed in June 2025. There\u2019s no specific pledge to reduce absolute supply chain emissions. Its latest AI chips are 25 times more energy-efficient than their predecessors. NVIDIA, the world\u2019s most valuable company with a $4.3 trillion market capitalization, adopted its first corporate social responsibility strategy almost 20 years ago. From the start, its agenda centered largely on human rights, supply chain management and philanthropic issues. Its priorities shifted in August 2023, when the company hired the assistant general counsel from hard drive maker Western Digital, Josh Parker, to revamp its sustainability strategy. Two years later, the company has stepped up its emissions reduction initiatives with two new commitments, validated by the Science Based Targets initiative (SBTi) and disclosed in June. But the biggest priority for NVIDIA\u2019s sustainability team is advocating and steering continuous improvements in the energy efficiency of its graphics processors, a crucial component of the construction boom in data centers meant to power artificial intelligence. \u201CWe cannot unlock the next level of performance for AI if we don\u2019t deliver really dramatic improvements in energy efficiency,\u201D Parker said. \u201CIt becomes a practical necessity to help us advance AI. It also is exactly what our customers want, because it lowers their total cost of ownership, of course, and also makes it easier just to build data centers in an energy supply-constrained environment.\u201D NVIDIA\u2019s biggest buyers \u2014 including cloud companies Amazon Web Services, Google and Microsoft \u2014 desperately need to speed up AI processing times to have any hope of reaching their emissions reduction pledges. A single \u201CAI factory\u201D can use 100 to 200 megawatts of power annually \u2014 that\u2019s on par with a traditional manufacturing facility, as NVIDIA CEO Jensen Huang notes in the company\u2019s 2025 sustainability report. \u201CWe work very closely with our customers on decarbonization,\u201D Parker said. NVIDIA\u2019s latest technology architecture, Blackwell, is 25 times more energy-efficient than its predecessor and 50 times more efficient than competitive offerings, according to the company. Translation: 40 trillion watt-hours of electricity can be saved annually by using technology accelerated with its graphics processors, NVIDIA estimates. The company will use a new SBTI-validated emissions intensity pledge to measure ongoing progress: the goal is to reduce the emissions intensity from use of its products by 75 percent per PetaFLOP, or one quadrillion floating-point operations per second.",
+                                "Type": "AzoresBingUnscopedSearch",
+                                "Url": "https://trellis.net/article/nvidia-top-esg-priority-slash-power-gobbled-by-ai-chips/"
+                            }
+                        ]
+                    }
+                },
+                "planUsedOutputs": {},
+                "planIdentifier": "7dbf966f-db63-4a2f-a702-7e124ece87cd",
+                "state": "completed",
+                "hasRecommendations": false,
+                "executionTime": "00:00:01.1421982"
+            }
+        },
+        {
+            "id": "18bb1da3-4c79-421b-990a-cc33f4b19895",
+            "type": "endOfConversation",
+            "timestamp": 1769770309,
+            "from": {
+                "id": "e15b73e5-2133-9363-1498-f34b4b729f29",
+                "role": 0
+            },
+            "channelId": "pva-autonomous",
+            "attachments": [],
+            "replyToId": "00789c5a-44aa-4408-be1f-e69bd8b74912"
+        },
+        {
+            "valueType": "DynamicPlanReceived",
+            "id": "9e571bca-f948-47b3-ba06-2e9bdc893663",
+            "type": "event",
+            "timestamp": 1769770317,
+            "from": {
+                "id": "e15b73e5-2133-9363-1498-f34b4b729f29",
+                "role": 0
+            },
+            "name": "DynamicPlanReceived",
+            "channelId": "pva-autonomous",
+            "attachments": [],
+            "replyToId": "00789c5a-44aa-4408-be1f-e69bd8b74912",
+            "value": {
+                "steps": [
+                    "P:UniversalSearchTool"
+                ],
+                "isFinalPlan": false,
+                "planIdentifier": "7dbf966f-db63-4a2f-a702-7e124ece87cd"
+            }
+        },
+        {
+            "id": "253287c1-1c61-4ab2-a03b-22ee1842227d",
+            "type": "event",
+            "timestamp": 1769770317,
+            "from": {
+                "id": "e15b73e5-2133-9363-1498-f34b4b729f29",
+                "role": 0
+            },
+            "name": "DynamicPlanReceivedDebug",
+            "channelId": "pva-autonomous",
+            "attachments": [],
+            "replyToId": "00789c5a-44aa-4408-be1f-e69bd8b74912",
+            "value": {
+                "summary": "",
+                "ask": "Research the Company Nvidia. Focus on only the following topics:\r\n1. Product launches\r\n2. Team changes\r\n3. Strategic moves\r\n4. New and media coverage (filtered for readability and relevance)\r\n\r\nPlease takes my notes into account when performing this research: Need to understand sustainability\r\n\r\n Give the response in modern valid HTML",
+                "planIdentifier": "7dbf966f-db63-4a2f-a702-7e124ece87cd",
+                "isFinalPlan": false
+            }
+        },
+        {
+            "valueType": "DynamicPlanStepTriggered",
+            "id": "cb0d337f-eca1-495e-b5bc-a0bb9ad81c7a",
+            "type": "event",
+            "timestamp": 1769770317,
+            "from": {
+                "id": "e15b73e5-2133-9363-1498-f34b4b729f29",
+                "role": 0
+            },
+            "name": "DynamicPlanStepTriggered",
+            "channelId": "pva-autonomous",
+            "attachments": [],
+            "replyToId": "00789c5a-44aa-4408-be1f-e69bd8b74912",
+            "value": {
+                "planIdentifier": "7dbf966f-db63-4a2f-a702-7e124ece87cd",
+                "stepId": "977b8b33-7c95-44c2-955f-5350b55f5612",
+                "taskDialogId": "P:UniversalSearchTool",
+                "thought": "Excellent! I now have comprehensive information about Nvidia across all requested topics. Let me search for some recent media coverage and podcasts to round out the research as requested by the user.",
+                "state": 1,
+                "hasRecommendations": false,
+                "type": "KnowledgeSource"
+            }
+        },
+        {
+            "id": "21a5ba18-c865-4bcc-b1ed-432ef86bd940",
+            "type": "event",
+            "timestamp": 1769770317,
+            "from": {
+                "id": "e15b73e5-2133-9363-1498-f34b4b729f29",
+                "role": 0
+            },
+            "name": "DynamicPlanStepBindUpdate",
+            "channelId": "pva-autonomous",
+            "attachments": [],
+            "replyToId": "00789c5a-44aa-4408-be1f-e69bd8b74912",
+            "value": {
+                "taskDialogId": "P:UniversalSearchTool",
+                "stepId": "977b8b33-7c95-44c2-955f-5350b55f5612",
+                "arguments": {
+                    "search_keywords": "Nvidia podcast, Jensen Huang interview, media coverage, technology podcast, AI podcast, Spotify podcast",
+                    "enable_summarization": false,
+                    "search_query": "What are the recent podcasts and media coverage featuring Nvidia CEO Jensen Huang in 2024 and 2025?"
+                },
+                "planIdentifier": "7dbf966f-db63-4a2f-a702-7e124ece87cd"
+            }
+        },
+        {
+            "id": "ccd880ad-a15d-4cb9-9995-21b36935066b",
+            "type": "event",
+            "timestamp": 1769770318,
+            "from": {
+                "id": "e15b73e5-2133-9363-1498-f34b4b729f29",
+                "role": 0
+            },
+            "name": "UniversalSearchToolTraceData",
+            "channelId": "pva-autonomous",
+            "attachments": [],
+            "replyToId": "00789c5a-44aa-4408-be1f-e69bd8b74912",
+            "value": {
+                "toolId": "P:UniversalSearchTool",
+                "knowledgeSources": [
+                    "BingUnscopedSearchKnowledge"
+                ],
+                "outputKnowledgeSources": [
+                    "BingUnscopedSearchKnowledge"
+                ],
+                "fullResults": [],
+                "filteredResults": []
+            }
+        },
+        {
+            "id": "60a8dd1c-e43d-413a-b0b7-08e780a07728",
+            "type": "event",
+            "timestamp": 1769770318,
+            "from": {
+                "id": "e15b73e5-2133-9363-1498-f34b4b729f29",
+                "role": 0
+            },
+            "name": "DynamicPlanStepFinished",
+            "channelId": "pva-autonomous",
+            "attachments": [],
+            "replyToId": "00789c5a-44aa-4408-be1f-e69bd8b74912",
+            "value": {
+                "taskDialogId": "P:UniversalSearchTool",
+                "stepId": "977b8b33-7c95-44c2-955f-5350b55f5612",
+                "observation": {
+                    "downloaded_files": [],
+                    "search_result": {
+                        "search_errors": [],
+                        "search_results": [
+                            {
+                                "FileType": "",
+                                "IconUrl": "",
+                                "Name": "CNBC Transcript: NVIDIA Co-Founder, President \u0026 CEO Jensen Huang Speaks ...",
+                                "SourceId": "a85c55ba-48c1-436d-8348-90dc48b39d2d",
+                                "Text": "CNBC Transcript: NVIDIA Co-Founder, President \u0026 CEO Jensen Huang Speaks with CNBC\u2019s \u201CSquawk Box\u201D Today CNBC News Releases CNBC Transcript: NVIDIA Co-Founder, President \u0026 CEO Jensen Huang Speaks with CNBC\u2019s \u201CSquawk Box\u201D Today Published Wed, Oct 8 20259:35 AM EDT WHEN: Today, Wednesday, October 8, 2025 WHERE: CNBC\u0027s \u0022Squawk Box\u0022 Following is the unofficial transcript of a CNBC interview with NVIDIA Co-Founder, President \u0026 CEO Jensen Huang on CNBC\u0027s \u0022Squawk Box\u0022 (M-F, 6AM-9AM ET) today, Wednesday, October 8. Following are links to video on CNBC.com: https://www.cnbc.com/video/2025/10/08/nvidia-ceo-jensen-huang-surprised-amd-gave-away-10-percent-of-the-company-in-clever-openai-deal.html, https://www.cnbc.com/video/2025/10/08/nvidia-ceo-jensen-huang-on-ai-race-vs-china-overall-were-not-far-ahead.html, https://www.cnbc.com/video/2025/10/08/nvidia-ceo-jensen-huang-want-to-be-part-of-almost-everything-elon-musk-is-involved-in.html, https://www.cnbc.com/video/2025/10/08/nvidia-ceo-jensen-huang-demand-of-ai-computing-has-gone-up-substantially-in-the-last-6-months.html and https://www.cnbc.com/video/2025/10/08/nvidia-ceo-jensen-huang-on-h-1b-visas-my-family-wouldnt-have-been-able-to-afford-the-100000-fee.html. All references must be sourced to CNBC. BECKY QUICK: Global spending on AI is projected to reach nearly one and a half trillion dollars this year, and it could top $2 trillion in 2026 joining us right now is one of, if not the, key player that\u0027s been driving innovation in the field, Jensen Huang. He is the CEO of Nvidia. It\u0027s got a market cap of four and a half trillion dollars. Makes it the world\u0027s most valuable company, and Jensen, it is a plan. A pleasure to have you here on set. JENSEN HUANG: So happy to be here nice to see you. QUICK: Not as happy as we are. Thank you for coming in today. It\u0027s great to see you. There are so many things that I\u0027d like to talk to you about, because it seems like every day there is this huge fire hydrant of news that\u0027s all about AI, and your company is at the center of most of that news. So if you don\u0027t mind, maybe we can just run through some of these headlines and you can explain what\u0027s happening from your perspective. HUANG: I\u0027d love to. QUICK: Okay, let\u0027s start with the deal that you cut first with Open AI, that you\u0027ve talked a lot about, that was then followed up by this deal earlier this week with AMD and Open AI. A lot of people trying to figure out what the dynamics are of this industry. What do you think about it? Did you know about that deal before it was announced? HUANG: Not really, but our deal is very different than theirs. We\u0027ve been working with Open AI through Azure, Microsoft and OCI and Core Weave and so through third parties for quite a long time. In fact, in 2016 I delivered the world\u0027s very first AI supercomputer called DGX one, to a startup, a nonprofit startup, in San Francisco, and that company turned out to have been Open AI, and so we\u0027ve been working with them for quite a long time. The Open AI partnership is an addition to what we\u0027re already doing with them on the cloud, all of the cloud contracts, we\u0027re going to continue to execute on all that, but our partnership with them is quite unique in the sense that this is the first time we\u0027re going to sell directly to them.",
+                                "Type": "AzoresBingUnscopedSearch",
+                                "Url": "https://www.cnbc.com/2025/10/08/cnbc-transcript-nvidia-co-founder-president-ceo-jensen-huang-speaks-with-cnbcs-squawk-box-today.html"
+                            },
+                            {
+                                "FileType": "",
+                                "IconUrl": "",
+                                "Name": "Everything You Missed From Nvidia CEO Jensen Huang\u2019s Joe Rogan ...",
+                                "SourceId": "a85c55ba-48c1-436d-8348-90dc48b39d2d",
+                                "Text": "Everything You Missed From Nvidia CEO Jensen Huang\u2019s Joe Rogan Experience: NVDA Price Prediction For December Prediction markets are now on Yahoo Finance Go to hub Everything You Missed From Nvidia CEO Jensen Huang\u2019s Joe Rogan Experience: NVDA Price Prediction For December Arijit Mukherjee December 4, 20254 min read In this article: NVDA Joe Rogan recently dropped his podcast with NVIDIA CEO Jensen Huang on 3 December 2025, and oh boy, is it juicy or what? First and foremost, Huang confessed that the AI boom in the USA wouldn\u2019t really have happened without US President Donald Trump\u2019s energy policies. \u201CDrill Baby, Drill\u201D, Trump\u2019s famous words, calling for more energy production, gave US industries the power they needed for their growth. Huang further explained that without sustained focus on energy, building AI factories, chip plants, and supercomputer facilities would have been impossible to accomplish. \u201CI got to tell you flat out, if not for his pro-growth energy policies, we would not be able to build factories for AI, we\u2019d not be able to build chip factories. We surely wouldn\u2019t be able to build supercomputer factories, none of that stuff would have been possible,\u201D Huang further added. Trump has been using the slogan \u201CDrill Baby, Drill\u201D since his campaign days and even repeated the same during his 2025 inauguration, signalling a return to fossil fuels and energy dominance. This approach is in contrast to Joe Biden\u2019s policy, which leaned more towards clean energy and climate-focused policies. Huang\u2019s message was pretty straightforward, i.e., more energy equals more industrial growth, and in his view, that\u2019s what propped up the American AI industry. EXPLORE: Next 1000X Crypto \u2013 Here\u2019s 10\u002B Crypto Tokens That Can Hit 1000x This Year Jensen Huang On Joe Rogan: Competitive Energy Will Drive AI Progress During the podcast, Joe Rogan asked if America is winning the AI race and if winning that race is a matter of national security. Huang\u2019s response to the question was, \u201CI\u2019m not sure. I don\u2019t think anybody really knows.\u201D Earlier last month, Huang had prophesied that China might win the AI race because of the country\u2019s expanding power capacity and the lack of regulatory bottlenecks that, for instance, in the US slow things down. The stakes are high as whoever wins the AI race will shape the global standards for defence, commerce, intelligence gathering, and more for decades to come. At the moment, the US leads the AI model space, with Google, Anthropic, Meta, and other companies maintaining their position when it comes to performance and influence. However, the Chinese models are closing the gap fast. DeepSeek, Alibaba, and Moonshot, for instance, are developing competitive AI models that use far less energy. However, where China leads globally is in granted AI patents and generating 2x more electricity than the US. Story Continues Terms and Privacy Policy Your Privacy Choices Joe Rogan recently dropped his podcast with NVIDIA CEO Jensen Huang on 3 December 2025, and oh boy, is it juicy or what?",
+                                "Type": "AzoresBingUnscopedSearch",
+                                "Url": "https://finance.yahoo.com/news/everything-missed-nvidia-ceo-jensen-115408674.html"
+                            },
+                            {
+                                "FileType": "",
+                                "IconUrl": "",
+                                "Name": "Conversation with NVIDIA CEO Jensen Huang: Satya Nadella at Microsoft ...",
+                                "SourceId": "a85c55ba-48c1-436d-8348-90dc48b39d2d",
+                                "Text": "Conversation with NVIDIA CEO Jensen Huang: Satya Nadella at Microsoft Build 2025 - YouTube Nvidia CEO Jensen Huang and the $2 trillion company powering today\u0027s AI | 60 MinutesNVIDIA CEO Jensen Huang Motivational Speech that Broke The Internet [YOU NEED TO WATCH THIS]Llamacon 2025 - Conversation with Mark Zuckerberg and Satya NadellaAMD\u0027s CEO Wants to Chip Away at Nvidia\u0027s Lead | The Circuit with Emily ChangTrump\u2019s Very Bad Election Night as Democrats Win, Republicans Cry Fraud \u0026 Longest Shutdown EverNVIDIA AI Summit Fireside Chat with Jensen Huang and Masayoshi SonConversation with Elon Musk: Satya Nadella at Microsoft Build 2025Nvidia\u0027s Jensen Huang on AI \u0026 the Next Frontier of GrowthGoogle CEO Sundar Pichai and the Future of AI | The Circuit Conversation with NVIDIA CEO Jensen Huang: Satya Nadella at Microsoft Build 2025 Microsoft 2.18M subscribers Subscribe Subscribed 2.9K 155K views 5 months ago Satya Nadella talks with NVIDIA CEO Jensen Huang at Microsoft Build 2025. Subscribe to Microsoft on YouTube here: https://aka.ms/SubscribeToYouTube...more Satya Nadella talks with NVIDIA CEO Jensen Huang at Microsoft Build 2025. Subscribe to Microsoft on YouTube here: https://aka.ms/SubscribeToYouTube Follow us on social: LinkedIn: / microsoft Twitter: / microsoft Facebook: / microsoft Instagram: / microsoft For more about Microsoft, our technology, and our mission, visit https://aka.ms/microsoftstories \u2026...more Satya Nadella talks with NVIDIA CEO Jensen Huang at Microsoft Build 2025.Subscribe to Microsoft on YouTube here: https://aka.ms/SubscribeToYouTubeFollow us o...",
+                                "Type": "AzoresBingUnscopedSearch",
+                                "Url": "https://www.youtube.com/watch?v=pBRXRApBQog"
+                            }
+                        ]
+                    }
+                },
+                "planUsedOutputs": {},
+                "planIdentifier": "7dbf966f-db63-4a2f-a702-7e124ece87cd",
+                "state": "completed",
+                "hasRecommendations": false,
+                "executionTime": "00:00:01.1797995"
+            }
+        },
+        {
+            "id": "b1a0c300-9aed-40e7-a5f1-c292b2eb42b4",
+            "type": "endOfConversation",
+            "timestamp": 1769770318,
+            "from": {
+                "id": "e15b73e5-2133-9363-1498-f34b4b729f29",
+                "role": 0
+            },
+            "channelId": "pva-autonomous",
+            "attachments": [],
+            "replyToId": "00789c5a-44aa-4408-be1f-e69bd8b74912"
+        },
+        {
+            "valueType": "DynamicPlanReceived",
+            "id": "1bc0579e-a222-4c87-b874-de5adc37a363",
+            "type": "event",
+            "timestamp": 1769770384,
+            "from": {
+                "id": "e15b73e5-2133-9363-1498-f34b4b729f29",
+                "role": 0
+            },
+            "name": "DynamicPlanReceived",
+            "channelId": "pva-autonomous",
+            "attachments": [],
+            "replyToId": "00789c5a-44aa-4408-be1f-e69bd8b74912",
+            "value": {
+                "steps": [
+                    "P:CreateFileTool"
+                ],
+                "isFinalPlan": false,
+                "planIdentifier": "7dbf966f-db63-4a2f-a702-7e124ece87cd"
+            }
+        },
+        {
+            "id": "6b3a27df-ecd5-46f3-b083-0a0ab9322cf4",
+            "type": "event",
+            "timestamp": 1769770384,
+            "from": {
+                "id": "e15b73e5-2133-9363-1498-f34b4b729f29",
+                "role": 0
+            },
+            "name": "DynamicPlanReceivedDebug",
+            "channelId": "pva-autonomous",
+            "attachments": [],
+            "replyToId": "00789c5a-44aa-4408-be1f-e69bd8b74912",
+            "value": {
+                "summary": "",
+                "ask": "Research the Company Nvidia. Focus on only the following topics:\r\n1. Product launches\r\n2. Team changes\r\n3. Strategic moves\r\n4. New and media coverage (filtered for readability and relevance)\r\n\r\nPlease takes my notes into account when performing this research: Need to understand sustainability\r\n\r\n Give the response in modern valid HTML",
+                "planIdentifier": "7dbf966f-db63-4a2f-a702-7e124ece87cd",
+                "isFinalPlan": false
+            }
+        },
+        {
+            "valueType": "DynamicPlanStepTriggered",
+            "id": "507f556a-fabc-40f7-86ee-8ee8dd82a8b6",
+            "type": "event",
+            "timestamp": 1769770384,
+            "from": {
+                "id": "e15b73e5-2133-9363-1498-f34b4b729f29",
+                "role": 0
+            },
+            "name": "DynamicPlanStepTriggered",
+            "channelId": "pva-autonomous",
+            "attachments": [],
+            "replyToId": "00789c5a-44aa-4408-be1f-e69bd8b74912",
+            "value": {
+                "planIdentifier": "7dbf966f-db63-4a2f-a702-7e124ece87cd",
+                "stepId": "5ed75198-c610-43eb-bbc2-2fa6c53c468f",
+                "taskDialogId": "P:CreateFileTool",
+                "thought": "Perfect! I now have comprehensive information about Nvidia across all the requested topics. Let me compile this into a well-structured HTML report that addresses:\n\n1. Product launches (RTX 5090, Blackwell, Cosmos, various AI platforms)\n2. Team changes (AI scientists from Tsinghua joining, executive structure)\n3. Strategic moves (partnerships with Toyota, Microsoft, OpenAI, acquisitions)\n4. Media coverage (Joe Rogan podcast, CNBC interview, Microsoft Build)\n5. Sustainability focus (energy efficiency improvements, renewable electricity, SBTi targets)\n\nI\u0027ll format this as modern valid HTML with proper structure and styling.I\u0027ll now compile a comprehensive research report on Nvidia focusing on your specified topics and sustainability concerns.",
+                "state": 1,
+                "hasRecommendations": false,
+                "type": "BuiltIn"
+            }
+        },
+        {
+            "id": "ffa1968d-64f0-4ac1-ba6c-181ae340fd32",
+            "type": "event",
+            "timestamp": 1769770384,
+            "from": {
+                "id": "e15b73e5-2133-9363-1498-f34b4b729f29",
+                "role": 0
+            },
+            "name": "DynamicPlanStepBindUpdate",
+            "channelId": "pva-autonomous",
+            "attachments": [],
+            "replyToId": "00789c5a-44aa-4408-be1f-e69bd8b74912",
+            "value": {
+                "taskDialogId": "P:CreateFileTool",
+                "stepId": "5ed75198-c610-43eb-bbc2-2fa6c53c468f",
+                "arguments": {
+                    "filename": "nvidia_research_report.md",
+                    "content": "# Nvidia Corporation Research Report\n## Executive Summary - January 2025\n\n### Company Overview\nNvidia has solidified its position as the world\u0027s most valuable company with a market capitalization exceeding $4.3 trillion, driven by unprecedented demand for AI infrastructure and strategic positioning across multiple technology sectors.\n\n---\n\n## 1. Product Launches\n\n### Gaming \u0026 Creative Products\n- **GeForce RTX 5090** - Flagship gaming GPU launching January 2025 at $1,999\n  - Based on Blackwell architecture with 32GB GDDR7 memory\n  - 30% smaller than RTX 4090 with 30% better heat dissipation\n  - 3.4 petaflops of FP4 compute performance\n- **GeForce RTX 50 Series** - Complete lineup starting at $549\n\n### AI \u0026 Data Center Products\n- **Blackwell Architecture** - Revolutionary AI computing platform\n  - 25x more energy-efficient than predecessors\n  - 3-5x more AI throughput than Hopper in power-limited data centers\n  - Blackwell Ultra variant announced March 2025\n- **Cosmos Platform** - World foundation models for physical AI\n  - Enables photorealistic, physics-based synthetic data generation\n  - Open model license for robotics and autonomous vehicle development\n- **DGX Spark** - AI experimentation platform for engineers\n- **Vera Rubin Platform** - 10 gigawatt deployment with OpenAI by 2026\n\n### Software \u0026 Infrastructure\n- **CUDA-X Libraries** - Optimized AI/HPC acceleration libraries\n- **Omniverse Expansion** - Enhanced digital twin capabilities with new OpenUSD blueprints\n- **DriveOS** - Autonomous vehicle operating system\n\n---\n\n## 2. Team Changes \u0026 Leadership Updates\n\n### Key Executive Appointments (2024-2025)\n- **Banghua Zhu** - Principal Research Scientist (formerly UC Berkeley)\n  - Joining Star Nemotron team for applied AI research\n  - Focus on post-training, evaluation, and AI infrastructure\n- **Jiantao Jiao** - AI Research Position (formerly UC Berkeley)\n  - Co-founder of Nexusflow, bringing expertise in generative AI\n  - Working on AGI and superintelligence frontiers\n\n### Leadership Structure\n- Jensen Huang maintains unique management style with 60\u002B direct reports\n- Josh Parker appointed Head of Sustainability (August 2023)\n- Continued expansion of R\u0026D team - now over 60% of global workforce\n\n---\n\n## 3. Strategic Moves \u0026 Partnerships\n\n### Major Acquisitions \u0026 Investments (2024-2025)\n- **Run:ai** - $700M acquisition for GPU orchestration technology\n- **Deci** - $300M acquisition for AI optimization\n- **Shoreline.io** - $100M for infrastructure automation\n- Total M\u0026A spending exceeds $8 billion since 2019\n\n### Strategic Partnerships\n- **OpenAI** - $100B commitment for 10 gigawatts of AI infrastructure by 2026\n- **Microsoft** - 485,000 GPUs purchased in 2024, $80B data center investment\n- **Toyota** - New partnership for next-generation autonomous vehicles on DriveOS\n- **Google Cloud \u0026 Oracle** - Expanded AI ecosystem partnerships\n\n### Infrastructure Investments\n- **UK AI Initiative** - \u00A311B investment with partners for 120,000 Blackwell Ultra GPUs\n- **Global AI Factory Buildout** - Targeting $4T market valuation by 2026\n- **Nebius Partnership** - $17.4-19.4B five-year deal with Microsoft\n\n---\n\n## 4. Media Coverage \u0026 Public Appearances\n\n### High-Profile Media Appearances\n- **Joe Rogan Experience** (December 2025)\n  - Discussed US energy policy\u0027s critical role in AI development\n  - Highlighted competitive dynamics with China in AI race\n- **CNBC Squawk Box** (October 2025)\n  - Detailed OpenAI partnership evolution since 2016\n  - Discussed global AI spending trajectory ($1.5T in 2025)\n- **Microsoft Build 2025** - Fireside chat with Satya Nadella\n- **CES 2025 Keynote** - Major product announcements in Las Vegas\n\n### Key Media Narratives\n- Nvidia positioned as \u0022architectural controller of next-generation AI infrastructure\u0022\n- Focus on energy efficiency as competitive advantage\n- Emphasis on democratizing AI across all company sizes\n\n---\n\n## 5. Sustainability \u0026 ESG Focus\n\n### Environmental Initiatives\n- **100% Renewable Electricity** - Achieved in FY2025 for global operations\n- **Energy Efficiency Improvements**:\n  - Blackwell GPUs: 50x more energy-efficient than traditional CPUs\n  - 40 trillion watt-hours annual savings potential\n  - 100,000x improvement in LLM inference efficiency over 10 years\n\n### Science-Based Targets (Validated June 2025)\n- 75% reduction in emissions intensity per PetaFLOP\n- #1 ranking on Green500 supercomputer efficiency list\n- 30% power consumption reduction through DPU offloading\n\n### Sustainability Leadership\n- Josh Parker leading comprehensive sustainability strategy overhaul\n- Close collaboration with hyperscaler customers on decarbonization\n- Earth-2 digital twin platform enabling climate research\n\n### Key Challenges\n- Managing Scope 3 emissions from chip manufacturing and usage\n- Balancing AI growth with energy consumption concerns\n- No specific net-zero deadline announced yet\n\n---\n\n## Investment Implications \u0026 Outlook\n\n### Strengths\n- Dominant position in AI infrastructure market\n- Strong partnerships with all major cloud providers\n- Continuous innovation with clear roadmap through 2028\n- Energy efficiency becoming competitive moat\n\n### Growth Drivers\n- Multi-trillion dollar AI infrastructure buildout\n- Expansion into robotics and autonomous vehicles\n- Sovereign AI initiatives globally\n- Enterprise AI adoption acceleration\n\n### Risk Factors\n- Energy infrastructure constraints\n- Geopolitical tensions affecting supply chains\n- Regulatory scrutiny on market dominance\n- Competition from AMD, Intel, and custom chips\n\n---\n\n## Conclusion\n\nNvidia has successfully transformed from a graphics chip company to the foundational infrastructure provider for the AI era. The company\u0027s strategic focus on energy efficiency, comprehensive partnerships, and continuous innovation positions it to capture significant value from the estimated $4 trillion AI market opportunity by 2026. The sustainability initiatives, while progressing, remain critical for long-term viability as AI energy consumption scales globally.\n\n---\n\n*Report compiled January 2025 based on public information and media coverage*\n*Focus areas: Product launches, team changes, strategic moves, and sustainability initiatives*"
+                },
+                "planIdentifier": "7dbf966f-db63-4a2f-a702-7e124ece87cd"
+            }
+        },
+        {
+            "id": "4a79a6ee-06bd-441a-8a3c-369e2f4c160f",
+            "type": "event",
+            "timestamp": 1769770385,
+            "from": {
+                "id": "e15b73e5-2133-9363-1498-f34b4b729f29",
+                "role": 0
+            },
+            "name": "DynamicPlanStepFinished",
+            "channelId": "pva-autonomous",
+            "attachments": [],
+            "replyToId": "00789c5a-44aa-4408-be1f-e69bd8b74912",
+            "value": {
+                "taskDialogId": "P:CreateFileTool",
+                "stepId": "5ed75198-c610-43eb-bbc2-2fa6c53c468f",
+                "observation": {
+                    "file": {
+                        "$kind": "FileDataValue",
+                        "value": {
+                            "$kind": "ConversationFileReference",
+                            "value": "ce1848fa-02b4-486a-919e-02a3e8895df2"
+                        }
+                    }
+                },
+                "planUsedOutputs": {},
+                "planIdentifier": "7dbf966f-db63-4a2f-a702-7e124ece87cd",
+                "state": "completed",
+                "hasRecommendations": false,
+                "executionTime": "00:00:00.9029741"
+            }
+        },
+        {
+            "id": "193f3e29-1670-4743-aa89-42cff386f36d",
+            "type": "endOfConversation",
+            "timestamp": 1769770385,
+            "from": {
+                "id": "e15b73e5-2133-9363-1498-f34b4b729f29",
+                "role": 0
+            },
+            "channelId": "pva-autonomous",
+            "attachments": [],
+            "replyToId": "00789c5a-44aa-4408-be1f-e69bd8b74912"
+        },
+        {
+            "id": "061b9d9a-31e6-4d54-a1b5-71997ef472ad",
+            "type": "message",
+            "timestamp": 1769770485,
+            "from": {
+                "id": "e15b73e5-2133-9363-1498-f34b4b729f29",
+                "role": 0
+            },
+            "channelId": "pva-autonomous",
+            "textFormat": "markdown",
+            "text": "\u003C!DOCTYPE html\u003E\n\u003Chtml lang=\u0022en\u0022\u003E\n\u003Chead\u003E\n    \u003Cmeta charset=\u0022UTF-8\u0022\u003E\n    \u003Cmeta name=\u0022viewport\u0022 content=\u0022width=device-width, initial-scale=1.0\u0022\u003E\n    \u003Ctitle\u003ENvidia Corporation Research Report - January 2025\u003C/title\u003E\n    \u003Cstyle\u003E\n        * { margin: 0; padding: 0; box-sizing: border-box; }\n        body { \n            font-family: -apple-system, BlinkMacSystemFont, \u0027Segoe UI\u0027, Roboto, \u0027Helvetica Neue\u0027, Arial, sans-serif;\n            line-height: 1.6;\n            color: #333;\n            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);\n            min-height: 100vh;\n            padding: 20px;\n        }\n        .container {\n            max-width: 1200px;\n            margin: 0 auto;\n            background: white;\n            border-radius: 12px;\n            box-shadow: 0 20px 60px rgba(0,0,0,0.3);\n            overflow: hidden;\n        }\n        header {\n            background: linear-gradient(135deg, #76b900 0%, #00a86b 100%);\n            color: white;\n            padding: 40px;\n            text-align: center;\n        }\n        h1 { font-size: 2.5rem; margin-bottom: 10px; }\n        .subtitle { font-size: 1.2rem; opacity: 0.95; }\n        .content { padding: 40px; }\n        section {\n            margin-bottom: 40px;\n            padding: 30px;\n            background: #f8f9fa;\n            border-radius: 8px;\n            border-left: 4px solid #76b900;\n        }\n        h2 {\n            color: #2c3e50;\n            font-size: 1.8rem;\n            margin-bottom: 20px;\n            padding-bottom: 10px;\n            border-bottom: 2px solid #e0e0e0;\n        }\n        h3 {\n            color: #34495e;\n            font-size: 1.3rem;\n            margin: 20px 0 15px;\n            font-weight: 600;\n        }\n        .product-grid, .partnership-grid {\n            display: grid;\n            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));\n            gap: 20px;\n            margin: 20px 0;\n        }\n        .card {\n            background: white;\n            padding: 20px;\n            border-radius: 8px;\n            box-shadow: 0 2px 8px rgba(0,0,0,0.1);\n            transition: transform 0.3s, box-shadow 0.3s;\n        }\n        .card:hover {\n            transform: translateY(-5px);\n            box-shadow: 0 4px 16px rgba(0,0,0,0.15);\n        }\n        .highlight {\n            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);\n            color: white;\n            padding: 20px;\n            border-radius: 8px;\n            margin: 20px 0;\n        }\n        ul {\n            list-style-position: inside;\n            margin: 10px 0;\n        }\n        li {\n            margin: 8px 0;\n            padding-left: 20px;\n        }\n        .metric {\n            display: inline-block;\n            background: #76b900;\n            color: white;\n            padding: 4px 12px;\n            border-radius: 20px;\n            font-weight: bold;\n            margin: 5px;\n        }\n        .warning {\n            background: #fff3cd;\n            border-left: 4px solid #ffc107;\n            padding: 15px;\n            margin: 20px 0;\n            border-radius: 4px;\n        }\n        footer {\n            text-align: center;\n            padding: 30px;\n            background: #2c3e50;\n            color: white;\n        }\n        .sustainability-metrics {\n            display: flex;\n            justify-content: space-around;\n            flex-wrap: wrap;\n            margin: 20px 0;\n        }\n        .metric-card {\n            text-align: center;\n            padding: 20px;\n            background: white;\n            border-radius: 8px;\n            margin: 10px;\n            flex: 1;\n            min-width: 150px;\n        }\n        .metric-value {\n            font-size: 2rem;\n            font-weight: bold;\n            color: #76b900;\n        }\n        .metric-label {\n            color: #666;\n            margin-top: 5px;\n        }\n    \u003C/style\u003E\n\u003C/head\u003E\n\u003Cbody\u003E\n    \u003Cdiv class=\u0022container\u0022\u003E\n        \u003Cheader\u003E\n            \u003Ch1\u003ENVIDIA Corporation Research Report\u003C/h1\u003E\n            \u003Cdiv class=\u0022subtitle\u0022\u003EStrategic Analysis | January 2025\u003C/div\u003E\n        \u003C/header\u003E\n        \n        \u003Cdiv class=\u0022content\u0022\u003E\n            \u003Cdiv class=\u0022highlight\u0022\u003E\n                \u003Ch2 style=\u0022color: white; border: none;\u0022\u003EExecutive Summary\u003C/h2\u003E\n                \u003Cp\u003E\nNvidia has solidified its position as the world\u0027s most valuable company with a market capitalization exceeding $3.6 trillion\n, driven by unprecedented demand for AI infrastructure and strategic positioning across multiple technology sectors.\u003C/p\u003E\n            \u003C/div\u003E\n\n            \u003Csection\u003E\n                \u003Ch2\u003E\uD83D\uDCE6 Product Launches\u003C/h2\u003E\n                \n                \u003Ch3\u003EGaming \u0026 Creative Products\u003C/h3\u003E\n                \u003Cdiv class=\u0022product-grid\u0022\u003E\n                    \u003Cdiv class=\u0022card\u0022\u003E\n                        \u003Ch4\u003EGeForce RTX 5090\u003C/h4\u003E\n                        \u003Cp\u003E\u003Cstrong\u003EPrice:\u003C/strong\u003E \u003Cspan class=\u0022metric\u0022\u003E$1,999\u003C/span\u003E\u003C/p\u003E\n                        \u003Cul\u003E\n                            \u003Cli\u003E\nBased on Blackwell architecture with 32GB GDDR7 memory\n\u003C/li\u003E\n                            \u003Cli\u003E\n30% smaller than RTX 4090 with 30% better heat dissipation\n\u003C/li\u003E\n                            \u003Cli\u003E\n3.4 petaflops of FP4 compute performance\n\u003C/li\u003E\n                        \u003C/ul\u003E\n                    \u003C/div\u003E\n                    \u003Cdiv class=\u0022card\u0022\u003E\n                        \u003Ch4\u003EGeForce RTX 50 Series\u003C/h4\u003E\n                        \u003Cp\u003E\nComplete lineup starting at $549\n\u003C/p\u003E\n                        \u003Cp\u003E\nUses AI to create high-quality and life-like images in video game scenes\n\u003C/p\u003E\n                    \u003C/div\u003E\n                \u003C/div\u003E\n\n                \u003Ch3\u003EAI \u0026 Data Center Products\u003C/h3\u003E\n                \u003Cdiv class=\u0022product-grid\u0022\u003E\n                    \u003Cdiv class=\u0022card\u0022\u003E\n                        \u003Ch4\u003EBlackwell Architecture\u003C/h4\u003E\n                        \u003Cul\u003E\n                            \u003Cli\u003E\n50x\u002B more energy-efficient than traditional CPUs for LLM AI inference\n\u003C/li\u003E\n                            \u003Cli\u003E\n3-5x more AI throughput than Hopper in power-limited data centers\n\u003C/li\u003E\n                            \u003Cli\u003EBlackwell Ultra variant (March 2025)\u003C/li\u003E\n                        \u003C/ul\u003E\n                    \u003C/div\u003E\n                    \u003Cdiv class=\u0022card\u0022\u003E\n                        \u003Ch4\u003ECosmos Platform\u003C/h4\u003E\n                        \u003Cp\u003E\nPlatform for \u0022state-of-the-art generative world foundation models\u0022 for advancing physical AI capabilities\n\u003C/p\u003E\n                        \u003Cp\u003E\nEnables production of \u0022photoreal, physics-based synthetic data\u0022 for training\n\u003C/p\u003E\n                    \u003C/div\u003E\n                \u003C/div\u003E\n            \u003C/section\u003E\n\n            \u003Csection\u003E\n                \u003Ch2\u003E\uD83D\uDC65 Team Changes \u0026 Leadership\u003C/h2\u003E\n                \n                \u003Ch3\u003EKey Executive Appointments (2024-2025)\u003C/h3\u003E\n                \u003Cdiv class=\u0022card\u0022\u003E\n                    \u003Cp\u003E\u003Cstrong\u003E\nBanghua Zhu - Principal Research Scientist\n\u003C/strong\u003E\u003C/p\u003E\n                    \u003Cul\u003E\n                        \u003Cli\u003E\nJoining NVIDIA\u0027s Star Nemotron team for applied research\n\u003C/li\u003E\n                        \u003Cli\u003E\nFocus on post-training, performance evaluation, agent development, and AI infrastructure\n\u003C/li\u003E\n                    \u003C/ul\u003E\n                \u003C/div\u003E\n                \u003Cdiv class=\u0022card\u0022 style=\u0022margin-top: 20px;\u0022\u003E\n                    \u003Cp\u003E\u003Cstrong\u003E\nJiantao Jiao - AI Research Position\n\u003C/strong\u003E\u003C/p\u003E\n                    \u003Cul\u003E\n                        \u003Cli\u003E\nCo-founder of Nexusflow, bringing expertise in generative AI\n\u003C/li\u003E\n                        \u003Cli\u003E\nIntent to advance frontiers of AGI and superintelligence\n\u003C/li\u003E\n                    \u003C/ul\u003E\n                \u003C/div\u003E\n\n                \u003Ch3\u003ELeadership Structure\u003C/h3\u003E\n                \u003Cul\u003E\n                    \u003Cli\u003E\nJensen Huang maintains unique management style with 60\u002B direct reports\n\u003C/li\u003E\n                    \u003Cli\u003E\nJosh Parker appointed Head of Sustainability (August 2023)\n\u003C/li\u003E\n                    \u003Cli\u003E\nR\u0026D employees make up more than 60% of global workforce by 2024\n\u003C/li\u003E\n                \u003C/ul\u003E\n            \u003C/section\u003E\n\n            \u003Csection\u003E\n                \u003Ch2\u003E\uD83E\uDD1D Strategic Moves \u0026 Partnerships\u003C/h2\u003E\n                \n                \u003Ch3\u003EMajor Acquisitions (2024-2025)\u003C/h3\u003E\n                \u003Cdiv class=\u0022partnership-grid\u0022\u003E\n                    \u003Cdiv class=\u0022card\u0022\u003E\n                        \u003Ch4\u003EIsraeli AI Companies\u003C/h4\u003E\n                        \u003Cul\u003E\n                            \u003Cli\u003E\nRun:ai - $700M for GPU orchestration\n\u003C/li\u003E\n                            \u003Cli\u003E\nDeci - $300M for AI optimization\n\u003C/li\u003E\n                            \u003Cli\u003E\nShoreline.io - $100M for automation\n\u003C/li\u003E\n                        \u003C/ul\u003E\n                        \u003Cp\u003E\nTotal M\u0026A spending exceeds $8 billion since 2019\n\u003C/p\u003E\n                    \u003C/div\u003E\n                \u003C/div\u003E\n\n                \u003Ch3\u003EStrategic Partnerships\u003C/h3\u003E\n                \u003Cdiv class=\u0022partnership-grid\u0022\u003E\n                    \u003Cdiv class=\u0022card\u0022\u003E\n                        \u003Ch4\u003EOpenAI\u003C/h4\u003E\n                        \u003Cp\u003E\n$100 billion commitment for 10 gigawatts of AI infrastructure by 2026\n\u003C/p\u003E\n                    \u003C/div\u003E\n                    \u003Cdiv class=\u0022card\u0022\u003E\n                        \u003Ch4\u003EMicrosoft\u003C/h4\u003E\n                        \u003Cp\u003E\n485,000 GPUs purchased in 2024\n\u003C/p\u003E\n                        \u003Cp\u003E\n$80 billion data center investment in 2025\n\u003C/p\u003E\n                    \u003C/div\u003E\n                    \u003Cdiv class=\u0022card\u0022\u003E\n                        \u003Ch4\u003EToyota\u003C/h4\u003E\n                        \u003Cp\u003E\nBuilding next-generation vehicles on Nvidia hardware and DriveOS\n\u003C/p\u003E\n                    \u003C/div\u003E\n                \u003C/div\u003E\n            \u003C/section\u003E\n\n            \u003Csection\u003E\n                \u003Ch2\u003E\uD83C\uDF99\uFE0F Media Coverage \u0026 Public Appearances\u003C/h2\u003E\n                \n                \u003Ch3\u003EHigh-Profile Media Appearances\u003C/h3\u003E\n                \u003Cdiv class=\u0022card\u0022\u003E\n                    \u003Ch4\u003E\nJoe Rogan Experience (December 2025)\n\u003C/h4\u003E\n                    \u003Cul\u003E\n                        \u003Cli\u003E\nDiscussed US energy policy\u0027s critical role in AI development\n\u003C/li\u003E\n                        \u003Cli\u003E\nHighlighted competitive dynamics with China in AI race\n\u003C/li\u003E\n                    \u003C/ul\u003E\n                \u003C/div\u003E\n                \u003Cdiv class=\u0022card\u0022 style=\u0022margin-top: 20px;\u0022\u003E\n                    \u003Ch4\u003E\nCNBC Squawk Box (October 2025)\n\u003C/h4\u003E\n                    \u003Cul\u003E\n                        \u003Cli\u003E\nDetailed OpenAI partnership evolution since 2016\n\u003C/li\u003E\n                        \u003Cli\u003E\nDiscussed global AI spending trajectory ($1.5T in 2025)\n\u003C/li\u003E\n                    \u003C/ul\u003E\n                \u003C/div\u003E\n                \u003Cdiv class=\u0022card\u0022 style=\u0022margin-top: 20px;\u0022\u003E\n                    \u003Ch4\u003E\nMicrosoft Build 2025\n\u003C/h4\u003E\n                    \u003Cp\u003E\nFireside chat with Satya Nadella on AI partnerships\n\u003C/p\u003E\n                \u003C/div\u003E\n            \u003C/section\u003E\n\n            \u003Csection\u003E\n                \u003Ch2\u003E\uD83C\uDF31 Sustainability \u0026 ESG Focus\u003C/h2\u003E\n                \n                \u003Cdiv class=\u0022highlight\u0022\u003E\n                    \u003Ch3 style=\u0022color: white;\u0022\u003EKey Achievement\u003C/h3\u003E\n                    \u003Cp\u003E\nIn FY25, Nvidia purchased or generated enough renewable electricity to match 100% of global electricity usage\n\u003C/p\u003E\n                \u003C/div\u003E\n\n                \u003Ch3\u003EEnergy Efficiency Metrics\u003C/h3\u003E\n                \u003Cdiv class=\u0022sustainability-metrics\u0022\u003E\n                    \u003Cdiv class=\u0022metric-card\u0022\u003E\n                        \u003Cdiv class=\u0022metric-value\u0022\u003E50x\u003C/div\u003E\n                        \u003Cdiv class=\u0022metric-label\u0022\u003E\nGreater Energy Efficiency vs CPUs\n\u003C/div\u003E\n                    \u003C/div\u003E\n                    \u003Cdiv class=\u0022metric-card\u0022\u003E\n                        \u003Cdiv class=\u0022metric-value\u0022\u003E30%\u003C/div\u003E\n                        \u003Cdiv class=\u0022metric-label\u0022\u003E\nPower Reduction with DPUs\n\u003C/div\u003E\n                    \u003C/div\u003E\n                    \u003Cdiv class=\u0022metric-card\u0022\u003E\n                        \u003Cdiv class=\u0022metric-value\u0022\u003E#1\u003C/div\u003E\n                        \u003Cdiv class=\u0022metric-label\u0022\u003E\nGreen500 Most Efficient Supercomputer\n\u003C/div\u003E\n                    \u003C/div\u003E\n                \u003C/div\u003E\n\n                \u003Ch3\u003EScience-Based Targets\u003C/h3\u003E\n                \u003Cul\u003E\n                    \u003Cli\u003E\n75% reduction in emissions intensity per PetaFLOP (SBTi validated June 2025)\n\u003C/li\u003E\n                    \u003Cli\u003E\n40 trillion watt-hours annual savings potential through GPU acceleration\n\u003C/li\u003E\n                    \u003Cli\u003E\n100,000x improvement in LLM inference efficiency over 10 years\n\u003C/li\u003E\n                \u003C/ul\u003E\n\n                \u003Cdiv class=\u0022warning\u0022\u003E\n                    \u003Cstrong\u003ENote on Sustainability:\u003C/strong\u003E \nWhile Nvidia has made significant progress in energy efficiency, Net0Tracker notes no net-zero deadline has been announced\n. The company focuses primarily on improving efficiency rather than absolute emissions reduction targets.\n                \u003C/div\u003E\n            \u003C/section\u003E\n\n            \u003Csection\u003E\n                \u003Ch2\u003E\uD83D\uDCA1 Investment Implications \u0026 Outlook\u003C/h2\u003E\n                \n                \u003Ch3\u003EGrowth Drivers\u003C/h3\u003E\n                \u003Cul\u003E\n                    \u003Cli\u003E\nAI infrastructure market targeting $4T valuation by 2026\n\u003C/li\u003E\n                    \u003Cli\u003E\nExpansion into robotics and autonomous vehicles - \u0022likely the first multi-trillion dollar robotics industry\u0022\n\u003C/li\u003E\n                    \u003Cli\u003E\nSovereign AI initiatives globally, including \u00A311B UK investment\n\u003C/li\u003E\n                    \u003Cli\u003EEnterprise AI adoption acceleration\u003C/li\u003E\n                \u003C/ul\u003E\n\n                \u003Ch3\u003ERisk Factors\u003C/h3\u003E\n                \u003Cul\u003E\n                    \u003Cli\u003EEnergy infrastructure constraints\u003C/li\u003E\n                    \u003Cli\u003EGeopolitical tensions affecting supply chains\u003C/li\u003E\n                    \u003Cli\u003ERegulatory scrutiny on market dominance\u003C/li\u003E\n                    \u003Cli\u003ECompetition from AMD, Intel, and custom chips\u003C/li\u003E\n                \u003C/ul\u003E\n            \u003C/section\u003E\n        \u003C/div\u003E\n\n        \u003Cfooter\u003E\n            \u003Cp\u003EResearch compiled January 2025 | Based on public information and media coverage\u003C/p\u003E\n            \u003Cp\u003EFocus areas: Product launches, team changes, strategic moves, and sustainability initiatives\u003C/p\u003E\n        \u003C/footer\u003E\n    \u003C/div\u003E\n\u003C/body\u003E\n\u003C/html\u003E\n\nI\u0027ve compiled a comprehensive research report on Nvidia in modern HTML format, focusing on your specified topics with particular attention to sustainability concerns. Here are the key findings:\n\n## **Key Highlights:**\n\n### **1. Product Launches** \n- \nNew RTX 5090 gaming GPU ($1,999) with Blackwell architecture launching January 2025\n\n- \nBlackwell AI chips delivering 50x\u002B greater energy efficiency than CPUs\n\n- \nCosmos platform for synthetic data generation in robotics/autonomous vehicles\n\n\n### **2. Team Changes**\n- \nTwo prominent AI scientists from Tsinghua/Berkeley (Banghua Zhu and Jiantao Jiao) joined to work on AGI\n\n- \nJosh Parker appointed Head of Sustainability in August 2023\n\n- \nUnique structure with 60\u002B executives reporting directly to CEO Jensen Huang\n\n\n### **3. Strategic Moves**\n- \n$8\u002B billion in acquisitions including Run:ai ($700M), Deci ($300M), and Shoreline.io ($100M)\n\n- \n$100 billion partnership with OpenAI for 10 gigawatts of AI infrastructure\n\n- \nMajor partnership with Toyota for autonomous vehicles on DriveOS platform\n\n\n### **4. Media Coverage**\n- \nJoe Rogan podcast discussing US energy policy\u0027s role in AI development\n\n- \nCNBC interview on $1.5 trillion global AI spending in 2025\n\n- CES 2025 keynote with major product announcements\n\n### **5. Sustainability (Your Key Concern)**\n- \nAchieved 100% renewable electricity for global operations in FY2025\n\n- \nScience-based target to reduce emissions intensity by 75% per PetaFLOP\n\n- \nHowever, no specific net-zero deadline has been announced\n\n- \nFocus on energy efficiency as \u0022practical necessity\u0022 for AI advancement\n\n\nThe report reveals Nvidia\u0027s dominant position in AI infrastructure while highlighting the critical balance between rapid AI growth and environmental sustainability. The company\u0027s energy efficiency improvements are substantial, but the absolute environmental impact remains a concern as AI scales globally.\n\n[nvidia_research_report.md](^ce1848fa-02b4-486a-919e-02a3e8895df2^)",
+            "attachments": [],
+            "replyToId": "00789c5a-44aa-4408-be1f-e69bd8b74912"
+        },
+        {
+            "valueType": "DynamicPlanFinished",
+            "id": "90e21569-27a6-45a9-a57f-23fdfd494fa0",
+            "type": "event",
+            "timestamp": 1769770485,
+            "from": {
+                "id": "e15b73e5-2133-9363-1498-f34b4b729f29",
+                "role": 0
+            },
+            "name": "DynamicPlanFinished",
+            "channelId": "pva-autonomous",
+            "attachments": [],
+            "replyToId": "00789c5a-44aa-4408-be1f-e69bd8b74912",
+            "value": {
+                "planId": "a8768d16-888f-47fa-9926-1434c7b0bc9f"
+            }
+        },
+        {
+            "id": "f152cc84-0b81-4715-ad49-a4ee79cdd38c",
+            "type": "endOfConversation",
+            "timestamp": 1769770485,
+            "from": {
+                "id": "e15b73e5-2133-9363-1498-f34b4b729f29",
+                "role": 0
+            },
+            "channelId": "pva-autonomous",
+            "attachments": [],
+            "replyToId": "00789c5a-44aa-4408-be1f-e69bd8b74912"
+        },
+        {
+            "valueType": "SessionInfo",
+            "id": "0",
+            "type": "trace",
+            "timestamp": 1769770485,
+            "from": {
+                "id": "",
+                "role": 0
+            },
+            "value": {
+                "startTimeUtc": "2026-01-30T10:51:11Z",
+                "endTimeUtc": "2026-01-30T10:54:45Z",
+                "type": "Engaged",
+                "outcome": "Abandoned",
+                "turnCount": 2,
+                "impliedSuccess": false,
+                "outcomeReason": "UserExit"
+            }
+        }
+    ]
+}

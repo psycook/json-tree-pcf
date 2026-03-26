@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pac pcf push --publisher-prefix sc)",
+      "Bash(xargs cat)"
+    ]
+  }
+}
